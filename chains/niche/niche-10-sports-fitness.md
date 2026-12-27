@@ -25,10 +25,10 @@ A fitness or sports business that sells personal training as session packs or mo
 5. **Session tracking for packs.** SuiteDash has no documented session counter, so use a checklist with one item per session in the pack. Staff check off each completed session. When the checklist is completed, send a renewal offer. A renewed pack gets a fresh checklist.
 6. **Sessions.** Booking reminders go out before each session, for example an email the day before and a text two hours before where texting is set up. SMS needs Twilio. After each session, log a note, update the last visit date, and check off the session for pack clients.
 7. **Monthly check-in.** Count from the start date and send a check-in form every 30 days. A check-in answer can offer an upgrade, such as moving from group to 1-on-1 training.
-8. **Intro offer.** For a group class intro, the intro form sends the intro invoice. When it is paid, give the intro class credits, send the welcome and release, and start a short follow-up sequence that leads to a membership or class pack choice.
+8. **Intro offer.** For a group class intro, convert the person to a Client before the intro form sends the intro invoice, because an Invoice needs the Client Role. When it is paid, give the intro class credits, send the welcome and release, and start a short follow-up sequence that leads to a membership or class pack choice.
 9. **Youth programs.** For a youth cohort, the parent is the contact who registers and pays. Collect the release and any required health forms from the parent. Send a weekly plan during the program, and offer re-enrollment at the end. Safety decisions, such as removing an athlete after a suspected head injury and confirming written clearance to return, stay with the coach.
 10. **Inactive members.** If the last visit date is two weeks ago, send a check-in with a booking link and alert the trainer.
-11. **Memberships and cancellation.** Memberships bill monthly. If a payment fails, ask the member to update the card. A cancel form ends the membership, and a win-back message can follow. Former members move to "Alumni / Former Members".
+11. **Memberships and cancellation.** Memberships bill monthly. If a payment fails, ask the member to update the card. A cancel form ends the membership, and a win-back message can follow. On cancellation, remove the package Circle and "Cleared to Train". Former members move to "Alumni / Former Members".
 
 ## What stays with a person
 

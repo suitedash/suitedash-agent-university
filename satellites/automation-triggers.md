@@ -82,7 +82,7 @@ TL;DR: An Automation Opportunity is an event the platform can detect, such as a 
 | Document Fully Signed (Staff) | A Document is fully signed by a Staff Target |
 | Autoresponder Drip Fires | At each autoresponder interval |
 | Drip Sequence Step Fires | At each Drip Sequence step |
-| Appointment Booked | An appointment is booked |
+| Appointment Booked | An appointment is booked through an Appointment Generator |
 | Appointment Rescheduled | An appointment is rescheduled |
 | Appointment Canceled | An appointment is canceled |
 | Appointment Completed | An appointment is marked completed |

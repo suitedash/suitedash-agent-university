@@ -40,7 +40,7 @@ Think of it from the billing side. When the business works with a Company, the i
 
 ## Primary Contact
 
-A Company cannot log in or type. Every Company needs a **Primary Contact**: a person with a name and, most importantly, an email address. The Primary Contact acts as the Company. There is exactly one Primary Contact per Company at a time.
+A Company cannot log in or type. Every Company needs a **Primary Contact**: a person with a name and, most importantly, an email address. The Primary Contact acts as the Company. All communication with the Company goes to the Primary Contact, and only to that person. There is exactly one Primary Contact per Company at a time.
 
 The Primary Contact can be changed as often as needed. When the person leaves, a new Primary Contact takes over, and all Invoices, Projects, and CRM history stay with the Company. Picture the Company as the car and the Primary Contact as whoever is in the driver's seat. See [The architect mindset](architect-mindset.md), section 20.
 
@@ -63,7 +63,7 @@ Salesperson has two meanings:
 
 By default all Salespersons see all Contacts and Companies. Claiming hides a record from other Salespersons, which suits commission-based teams. A claimed Contact can also be shared with other Salespersons as view-only. Admins and Office Managers always see everything. A Target can be claimed by only one Salesperson and still have a different Coordinator.
 
-For accounts with several Companies under one Primary Contact, a CRM setting chooses Shared Mode or Exclusive Mode. In Exclusive Mode, one Salesperson gets the whole group, and claiming can replace other Salespersons in that group. Because of that, treat Set Salesperson as an action with possible side effects, and mention it when the owner uses Salespersons.
+For accounts with several Companies under one Primary Contact, a CRM setting chooses Shared Mode or Exclusive Mode. In Exclusive Mode, one Salesperson gets the whole group, and claiming instantly replaces other Salespersons in that group. Because of that, treat Set Salesperson as an action with possible side effects, and mention it when the owner uses Salespersons.
 
 ## Staff Roles
 
