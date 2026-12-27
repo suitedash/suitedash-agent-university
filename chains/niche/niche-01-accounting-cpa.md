@@ -18,7 +18,7 @@ A CPA practice that does seasonal, deadline-driven tax work for the same clients
 
 ## Example setup
 
-1. **Inquiry.** An intake form asks which services the prospective client needs, such as individual tax, business tax, bookkeeping, or payroll. Set the form so new people enter as Prospects, because Circles need Prospect or Client. The form adds the person to a "New Prospect" Circle and to a service Circle for each service chosen. One client can be in several service Circles at once, and each service Circle can carry its own portal pages.
+1. **Inquiry.** An intake form asks which services the prospective client needs, such as individual tax, business tax, bookkeeping, or payroll. Set the form so new people enter as Prospects, because Circles need Prospect or Client. The exact form setting for the intake Role is not confirmed, so check it in the account. The form adds the person to a "New Prospect" Circle and to a service Circle for each service chosen. One client can be in several service Circles at once, and each service Circle can carry its own portal pages.
 2. **Consultation.** The reply includes a booking link. Booking reminders go out before the consultation. After the call, a staff member decides whether the firm takes the client on.
 3. **Proposal.** For a good fit, send a proposal with the service options. Follow-up reminders go out on a set cadence and stop when the proposal is approved or declined.
 4. **Engagement letter.** When the proposal is approved, convert the prospect to a Client and send the engagement letter for e-signature. Signature reminders stop once it is signed.

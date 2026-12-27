@@ -20,7 +20,7 @@ TL;DR: The Automation Suite is the set of actions an automation can run: message
 | Webhook Notification | Sends a webhook to an outside endpoint |
 | Create Note | Creates a CRM Note on the Target |
 
-Form Cannons and FLOW Cannons need the PLUS Bundle Power-Up. Only Cannons set to For use in Automations appear in firing menus. A deleted Cannon will not send, even if automations still call it.
+Form Cannons and FLOW Cannons need the PLUS Bundle Power-Up. Only Form Cannons and FLOW Cannons set to For use in Automations appear in firing menus. A deleted Cannon will not send, even if automations still call it.
 
 ## CRM and classification
 

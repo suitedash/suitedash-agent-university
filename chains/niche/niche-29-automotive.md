@@ -31,7 +31,7 @@ A shop that services, repairs, and details cars and light trucks for local drive
 
 ## Circles and triggers
 
-- **Type Circles.** Add the customer to a Type Circle for the kind of work, such as "Service", "Repair", or "Detailing". Only Prospects and Clients can be in Circles, so set the inquiry form so new customers enter as Prospects.
+- **Type Circles.** Add the customer to a Type Circle for the kind of work, such as "Service", "Repair", or "Detailing". Only Prospects and Clients can be in Circles, so set the inquiry form so new customers enter as Prospects. The exact form setting for the intake Role is not confirmed, so check it in the account.
 - **Step Circles.** Mark where the visit is with Step Circles such as "Service Step 1: Requested", "Service Step 2: Booked", "Service Step 3: Estimate Sent", and "Service Step 4: Ready for Pickup". At each transition, remove the previous Step Circle and add the next.
 - **Triggers.** Form Submitted starts the service request. Appointment Booked can start the appointment reminder. Estimate approval does not convert a Prospect to a Client, so convert the customer to a Client before the invoice is made available.
 

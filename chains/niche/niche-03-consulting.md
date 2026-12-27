@@ -18,7 +18,7 @@ A consulting firm that sells scoped engagements to businesses. The prospective c
 
 ## Example setup
 
-1. **Inquiry.** An intake form asks about the business and its challenges. For business clients, create the Company with its Primary Contact. Set the form so new inquiries enter as Prospects, because Circles need Prospect or Client. Add the inquiry to "New Prospect", tag the service line, and assign an intake coordinator.
+1. **Inquiry.** An intake form asks about the business and its challenges. For business clients, create the Company with its Primary Contact. Set the form so new inquiries enter as Prospects, because Circles need Prospect or Client. The exact form setting for the intake Role is not confirmed, so check it in the account. Add the inquiry to "New Prospect", tag the service line, and assign an intake coordinator.
 2. **Discovery session.** The reply includes a booking link for the discovery session. A reminder goes out the day before.
 3. **Qualification.** After the session, the consultant decides whether the engagement is a fit and runs an Auto-Template for the result. For a fit, send the statement of work for e-signature. A proposal with engagement options can come first if the firm uses one. Move the record to "SOW Sent" (or "Proposal Sent" if a proposal is used) and start follow-up reminders.
 4. **Signed statement of work.** When it is fully signed, stop the reminders, convert the prospect to a Client, send the portal invitation, and send the first milestone or mobilization invoice. If a proposal came first, the prospect already became a Client when it was approved.

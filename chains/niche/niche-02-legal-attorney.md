@@ -18,7 +18,7 @@ A firm that handles matters such as estate planning, family law, or personal inj
 
 ## Example setup
 
-1. **Inquiry.** An intake form describes the matter. Set the form so new inquiries enter as Prospects, because Circles need Prospect or Client. Add the inquiry to "New Prospect" and, based on the practice area chosen, to a practice area Circle such as "Estate Planning", "Family Law", or "Personal Injury". Assign an intake coordinator and save a short matter summary on the record.
+1. **Inquiry.** An intake form describes the matter. Set the form so new inquiries enter as Prospects, because Circles need Prospect or Client. The exact form setting for the intake Role is not confirmed, so check it in the account. Add the inquiry to "New Prospect" and, based on the practice area chosen, to a practice area Circle such as "Estate Planning", "Family Law", or "Personal Injury". Assign an intake coordinator and save a short matter summary on the record.
 2. **Conflict check and review.** A staff member runs the conflict check and reviews the matter. If declined, tag the record and send a polite reply. If accepted, the staff member runs an "Accepted: New Matter" Auto-Template.
 3. **Consultation.** The inquiry reply can include a consultation booking link. Reminders go out before the consultation. The accept or decline decision can also happen after this meeting.
 4. **Fee agreement.** The acceptance Auto-Template sends the fee agreement or engagement letter for e-signature, starts signature reminders, and hands the matter to the responsible attorney. If a key deadline is already known, such as a statute of limitations date, record it in a date field.

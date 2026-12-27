@@ -30,7 +30,7 @@ A logistics business that moves freight for shippers: truckload and less-than-tr
 
 ## Circles and triggers
 
-- **Type Circles.** Add the shipper to a Type Circle for the kind of work, such as "Truckload", "Less-Than-Truckload", or "Warehousing". Only Prospects and Clients can be in Circles, so set the inquiry form so new shippers enter as Prospects.
+- **Type Circles.** Add the shipper to a Type Circle for the kind of work, such as "Truckload", "Less-Than-Truckload", or "Warehousing". Only Prospects and Clients can be in Circles, so set the inquiry form so new shippers enter as Prospects. The exact form setting for the intake Role is not confirmed, so check it in the account.
 - **Step Circles.** Mark where the shipment is with Step Circles such as "Logistics Step 1: Quote Requested", "Logistics Step 2: Booked", "Logistics Step 3: In Transit", and "Logistics Step 4: Delivered". At each transition, remove the previous Step Circle and add the next.
 - **Triggers.** Form Submitted starts the quote request. When the shipper accepts, convert a new shipper to a Client before invoicing, because an Invoice needs the Client Role. Staff record in-transit and delivery updates.
 

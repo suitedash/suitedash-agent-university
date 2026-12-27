@@ -50,7 +50,7 @@ A Proposal Generator is not a Proposal. It is a factory that creates Proposals. 
 | **Recurring Task Generator** | A blueprint Task copied into a new Task each cycle. Different from a Task Template, which builds structure inside Projects |
 | **Recurring Expense Generator** | A new one-time Expense each cycle |
 | **Quiz** | A personal Quiz for each assignment, frozen as it was when assigned, so later edits do not change what assigned people see |
-| **Schedule** | A personal set of timed steps for each Target added. Only for Prospects and Clients. |
+| **Schedule** | A personal set of timed steps for each Target added. CRM Schedules are only for Prospects and Clients. Staff Schedules are separate. |
 
 ## Intake and onboarding Generators
 
