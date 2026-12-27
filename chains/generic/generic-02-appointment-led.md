@@ -11,8 +11,8 @@ A business whose sales run through a conversation: discovery calls at an agency,
 
 ## Example setup
 
-1. **Intake.** The Booking Form books the appointment and runs the Kickoff machinery. New people enter as Prospects, because Circles and Schedules need Prospect or Client. A known Contact booking another call does not get onboarded again.
-2. **Booked.** On Appointment Booked, set on the Appointment Generator, send a confirmation, alert staff, add "Call Scheduled", and add the person to an "Appointment Reminders" Dynamic Schedule. The platform supplies each booking's date and time as the Based-On Date.
+1. **Intake.** The Booking Form books the appointment and runs the Kickoff machinery. New people enter as Prospects, because Circles and Schedules need Prospect or Client. The exact form setting for the intake Role is not confirmed, so check it in the account. A known Contact booking another call does not get onboarded again.
+2. **Booked.** On Appointment Booked, set on the Appointment Generator, send a confirmation, alert staff, add "Call Scheduled", and add the person to an "Appointment Reminders" Dynamic Schedule. The platform supplies each booking's date and time as the Based-On Date. That Based-On Date and its Time Zone cannot be edited.
 3. **Reminders around the call.** For example, 14 days before send prep material, 7 days before send an agenda and optionally an Update Form for pre-call answers, 1 day before send an email and SMS, and 1 day after send a thank-you and next step.
 4. **Canceled.** Remove the reminders, add the person to a gentle "Rebooking Nurture" Schedule, and send a rebooking link.
 5. **Rescheduled.** Remove and re-add the person to "Appointment Reminders" so the sent flags reset, and confirm the new time. Whether re-adding picks up the new date is not confirmed, so check it in the account.

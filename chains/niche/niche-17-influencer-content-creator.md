@@ -20,7 +20,7 @@ A creator who works with brands on sponsorships, sells user-generated content pa
 
 1. **Brand inquiry.** A brand inquiry form collects the brief, deliverables, timeline, and budget. Add the brand contact to "New Prospect" and alert the creator.
 2. **Fit and quote.** The creator checks fit. For a fit, send a quote or proposal. Follow up until the brand decides.
-3. **Agreement.** When the quote is accepted, convert the brand contact to a Client and send the sponsorship agreement for e-signature, covering deliverables, disclosure, usage rights, and payment terms.
+3. **Agreement.** When the quote is accepted, convert the brand contact to a Client and send the sponsorship agreement for e-signature, covering deliverables, disclosure, usage rights, and payment terms. If the brand is a business, set it up as a Company with the brand contact as Primary Contact, and assign the agreement, invoices, and project to the Company.
 4. **Deposit.** When the agreement is signed, send the deposit invoice, for example half.
 5. **Draft approval.** Create the project for the sponsorship. Share the draft in the portal and ask the brand to approve it or request changes. Remind the brand if approval is waiting.
 6. **Posting and final invoice.** After posting, send the final invoice, for example the remaining half due in 30 days, and deliver a short results report.

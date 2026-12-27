@@ -12,11 +12,11 @@ The target audience is the mass of people who do not know the business yet. The 
 | Level | Where they are | What they can have |
 |---|---|---|
 | **Subscriber** | Marketing only. Not in the CRM | Email marketing and Drip Sequences in a Marketing Audience |
-| **Lead** | In the CRM | Follow-ups, Notes, Tags, Audiences. No portal, no Circles, no Proposals, no Projects |
-| **Prospect** | In the CRM | Optional portal access, Estimates, Proposals, Documents for signature, Circles. No Projects |
+| **Lead** | In the CRM | Follow-ups, Notes, Tags, Audiences. No portal, no Circles, no Estimates, Proposals, or Documents, no Projects |
+| **Prospect** | In the CRM | Optional portal access, Estimates, Proposals, Documents for signature, Circles. No Projects. No Invoices |
 | **Client** | In the CRM, highest Role | Everything, including Projects and invoicing |
 
-No rule says a Target must pass through every level. A business may bring people in as Clients, or as Prospects and then Clients, or skip Leads. Each business decides which levels fit, and transitions usually happen by automation or by staff at thresholds the business defines.
+No rule says a Target must pass through every level. A business may bring people in as Clients, or as Prospects and then Clients, or skip Leads. Each business decides which levels fit, and transitions usually happen by automation or by staff at thresholds the business defines. The move from Lead to Prospect is done by staff. Proposal approval converts a Prospect to a Client.
 
 ## The Roles in detail
 
@@ -40,7 +40,7 @@ Think of it from the billing side. When the business works with a Company, the i
 
 ## Primary Contact
 
-A Company cannot log in or type. Every Company needs a **Primary Contact**: a person with a name and, most importantly, an email address. The Primary Contact acts as the Company.
+A Company cannot log in or type. Every Company needs a **Primary Contact**: a person with a name and, most importantly, an email address. The Primary Contact acts as the Company. There is exactly one Primary Contact per Company at a time.
 
 The Primary Contact can be changed as often as needed. When the person leaves, a new Primary Contact takes over, and all Invoices, Projects, and CRM history stay with the Company. Picture the Company as the car and the Primary Contact as whoever is in the driver's seat. See [The architect mindset](architect-mindset.md), section 20.
 
@@ -61,13 +61,13 @@ Salesperson has two meanings:
 - **A staff Role.** A Salesperson can work on assigned Projects and has broad CRM access, but can edit or delete only Companies and Contacts they created, and can "Claim" Contacts.
 - **A per-Target field.** Each Target can have an assigned Salesperson, next to the Coordinator. The Coordinator is the point of contact. The Salesperson owns the sale. It can be set when the record is created, by a Kickoff Form, or by the Set Salesperson action.
 
-By default all Salespersons see all Contacts and Companies. Claiming hides a record from other Salespersons, which suits commission-based teams. Admins and Office Managers always see everything. A Target can be claimed by only one Salesperson and still have a different Coordinator.
+By default all Salespersons see all Contacts and Companies. Claiming hides a record from other Salespersons, which suits commission-based teams. A claimed Contact can also be shared with other Salespersons as view-only. Admins and Office Managers always see everything. A Target can be claimed by only one Salesperson and still have a different Coordinator.
 
 For accounts with several Companies under one Primary Contact, a CRM setting chooses Shared Mode or Exclusive Mode. In Exclusive Mode, one Salesperson gets the whole group, and claiming can replace other Salespersons in that group. Because of that, treat Set Salesperson as an action with possible side effects, and mention it when the owner uses Salespersons.
 
 ## Staff Roles
 
-From highest to lowest: Super Admin (one per account), Admin, Project Manager, Office Manager, Teammate, Salesperson, Freelancer. Staff Role changes go up only. Moving someone down means removing and re-adding the user. Teams are the staff-side equivalent of Circles.
+From highest to lowest: Super Admin (one per account, cannot be changed), Admin, Project Manager, Office Manager, Teammate, Salesperson, Freelancer. Staff Role changes go up only. Moving someone down means removing and re-adding the user. Teams are the staff-side equivalent of Circles.
 
 ## Not yet confirmed
 

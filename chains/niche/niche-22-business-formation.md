@@ -22,7 +22,7 @@ A business that helps people form an LLC or corporation, get an EIN, register in
 1. **Order.** An order form lets the client choose the service, such as forming an LLC. The confirmation asks the client to mention any date they need the business set up by.
 2. **Questionnaire.** Send an intake questionnaire for the details the filing needs, so each detail is asked for once. Remind the client if answers are missing.
 3. **Filing authorization.** Send the filing authorization, and any formation documents that need the client's signature, for e-signature. Remind the client if a signature is missing.
-4. **Payment.** Send the invoice with the service fee and the state fee listed separately. Filings can be held until the invoice is paid. When it is paid, convert the client to a Client if they are not one yet, and send the portal invitation.
+4. **Payment.** Convert the prospect to a Client before sending the invoice, unless they are already a Client. Send the invoice with the service fee and the state fee listed separately. Filings can be held until the invoice is paid. When it is paid, send the portal invitation if they do not have access yet.
 5. **Filing.** A staff member submits the filing with the state. Track each filing's status, and keep the client updated in the portal.
 6. **Delivery.** When the state returns the stamped certificate or documents, deliver them through the portal.
 7. **Yearly reminders.** Record yearly due dates, such as annual reports or franchise tax filings, and remind the client ahead of each one.

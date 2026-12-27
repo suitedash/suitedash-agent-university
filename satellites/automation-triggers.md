@@ -94,7 +94,7 @@ TL;DR: An Automation Opportunity is an event the platform can detect, such as a 
 |---|---|
 | Form Submitted | A form is completed. Can be set per answer choice |
 | Form Action Chain | A "Trigger Automations" step in a form's action chain runs |
-| FLOW Step Completed | One FLOW Step is completed |
+| FLOW Step Completed | One FLOW Step is completed. Automations on the final step do not run. Put completion automations on FLOW Completed. |
 | FLOW Completed | A whole FLOW is completed |
 | Checklist Completed | A Checklist is fully completed |
 | Checklist Item Status Changed | A Checklist Item starts, completes, or is marked stuck |
@@ -118,7 +118,7 @@ TL;DR: An Automation Opportunity is an event the platform can detect, such as a 
 | CRM Import | Applied inside the import wizard to newly imported Contacts |
 | Inside any automations setup | A saved template is pulled into the trigger being configured |
 | Nested in another automation | A Trigger Auto-Template action runs a whole template |
-| Custom Menu items | Runs on whoever clicks |
+| Custom Menu items | Runs on whoever clicks. New menu items need Thrive or Pinnacle. |
 | Buttons, images, and icons | Runs on the person who clicks. In emails, each recipient's link runs it on them |
 | Checklist Item links | Runs on the assignee when clicked |
 | Trigger Logic | Daily sweeps check IF and EVERY conditions and run the template on matches |

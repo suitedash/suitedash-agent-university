@@ -29,7 +29,7 @@ They overlap when a Generator is packaged as a template, but one creates records
 
 ## Use it in proposals
 
-When a step involves building a Form, Proposal, Portal Page, Dashboard, Project, or email, suggest checking the Template Library first. In the owner's words: "Start from a ready-made design unless you want to build it yourself."
+When a step involves building a Form, Proposal, Portal Page, Dashboard, Project, or email, suggest checking the Template Library first. "Start from a ready-made design unless you want to build it yourself."
 
 If a design is meant to be shared later as a template, list the connections the receiving account must make: expected Circles, Custom Fields, Schedules, and Generators.
 

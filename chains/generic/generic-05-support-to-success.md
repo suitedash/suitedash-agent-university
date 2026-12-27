@@ -23,7 +23,7 @@ A business with existing clients where support is a high-trust moment. After an 
 ## Rules this example respects
 
 - The clients here are already Clients, so Projects are allowed.
-- If the public Support Form is used by strangers, do not add Circles or portal actions until they are Prospects or Clients.
+- If the public Support Form is used by strangers, do not add Circles or portal actions until they are Prospects or Clients, and no Project until they are a Client.
 - The Support menu is controlled in the Support module settings, not by Circle menu rules.
 
 ## Setup notes

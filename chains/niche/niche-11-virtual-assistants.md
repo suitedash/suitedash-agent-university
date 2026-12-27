@@ -20,12 +20,12 @@ A virtual assistant or small agency that sells monthly hour plans to business ow
 
 1. **Inquiry.** An intake form asks about the tasks, hours, and tools the client needs. Send a link to book a discovery call, and follow up if it is not booked.
 2. **Discovery call.** After the call, a staff member records the result. A good fit receives the plan form. Not a fit and no-show each get their own follow-up.
-3. **Pick a plan and sign.** The plan form offers the monthly plans, for example 10, 20, or 40 hours. The choice sends the services agreement for e-signature. When it is signed, send the first invoice for that plan and convert the prospect to a Client.
+3. **Pick a plan and sign.** The plan form offers the monthly plans, for example 10, 20, or 40 hours. The choice sends the services agreement for e-signature. When it is signed, convert the prospect to a Client, then send the first invoice for that plan.
 4. **Onboarding.** Send a welcome message and an onboarding checklist that covers giving the assistant access. Create a support project for the client's requests. Remind the client if an onboarding step stalls.
 5. **Access.** Ask clients to share access through a password manager with limited permissions and two-factor sign-in, not by email. A person checks that each shared login works.
 6. **Kickoff call.** Book a kickoff call to agree how the work will run. After it, schedule reviews.
 7. **Monthly hours.** Each time the monthly payment succeeds, set the plan's hours for the month. If the business carries unused hours over, track that by hand unless the account supports it.
-8. **Requests.** A request form in the portal opens a task for the assistant and sends the client a receipt. An urgent request alerts the assistant right away.
+8. **Requests.** A Work Request Form in the portal submits a Work Request for the assistant and sends the client a receipt. An urgent request alerts the assistant right away.
 9. **Extra hours.** When a request needs more hours than the plan includes, the assistant enters the extra hours and sends an approval. When the client signs the approval, bill the extra hours.
 10. **Failed payment.** If a monthly payment fails, send the client a way to update the card and tell the agency owner.
 11. **Reviews.** Send a monthly summary, invite the client to a quarterly review, and ask for a testimonial.

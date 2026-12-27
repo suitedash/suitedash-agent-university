@@ -14,8 +14,8 @@ A business that sorts "ready to buy" from "needs nurturing" at the door, so sale
 1. **Quiz submitted.** The Quiz Form qualifies and runs the Kickoff machinery. Bring new people in as Prospects, so Proposals, Circles, and portal access are available on every branch. The exact form setting for the intake Role is not confirmed, so check it in the account.
 2. **Qualified answers.** Package the branch as an Auto-Template: alert staff, set the Salesperson or Coordinator, start the Dynamic Proposal Generator, and tell the person the proposal is coming.
 3. **Unqualified answers.** Package this branch too: add the person to a Marketing Audience with a Drip Sequence, and send a helpful not-right-now email. No sales assets are created.
-4. **Proposal approved.** Generate the agreement with the Document Generator.
-5. **Agreement signed.** Convert to Client and start the On-Demand Invoice Generator.
+4. **Proposal approved.** Convert to Client and generate the agreement with the Document Generator.
+5. **Agreement signed.** Start the On-Demand Invoice Generator.
 6. **Invoice paid.** Start the Project Generator. When the Project is generated, add "In Delivery", send the portal invitation, and apply the Folder Generator.
 7. **Return from nurture.** Drip emails can carry a personalized link, such as "I'm ready", that runs the qualified Auto-Template on the person who clicks, without retaking the quiz.
 

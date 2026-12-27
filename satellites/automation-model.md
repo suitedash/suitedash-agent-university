@@ -46,7 +46,7 @@ Applying a saved Auto-Template inside a trigger adds to what is already there an
 ### Ways an Auto-Template runs
 
 1. **By hand.** From a Contact's or Company's Dashboard, in bulk from the Contacts or Companies grid, or for a whole Circle. Typical use: a client picks a package by phone, staff apply the onboarding template in a few clicks, and the whole onboarding runs.
-2. **Click-to-Trigger.** Menu items, Button Blocks, images, icons, Checklist Item links, and links can run an Auto-Template. A common pattern offers options A, B, and C as three buttons, each wired to its own template, so the person picks a path with one click. In emails, each recipient's personalized link runs the template on that recipient.
+2. **Click-to-Trigger.** Menu items, Button Blocks, images, icons, Checklist Item links, and links can run an Auto-Template. New menu items need Thrive or Pinnacle. A common pattern offers options A, B, and C as three buttons, each wired to its own template, so the person picks a path with one click. In emails, each recipient's personalized link runs the template on that recipient.
 3. **Trigger Logic.** Conditions attached to the template, checked by a daily sweep:
    - **IF a Custom Field has a value**, with operators that fit the field type.
    - **IF today's date equals** a specific date, a date each year, a Custom Field date, a Custom Field date each year, or a Custom Field date plus or minus an offset.
@@ -57,7 +57,7 @@ Applying a saved Auto-Template inside a trigger adds to what is already there an
 ## Three different kinds of "logic"
 
 1. **Trigger Logic** on Auto-Templates fires automations on matching Targets during daily sweeps, with no form involved.
-2. **Form Conditional Logic** shows or hides fields while someone fills in a form. It fires no automations.
+2. **Form Conditional Logic** shows or hides fields while someone fills in a form. It fires no automations. Not available for the File Upload field. The Company Name field appears only if open-ended Company Name input is allowed.
 3. **Per-answer Form Automations** run different automations after submission depending on the answer chosen. This is how a form branches a workflow.
 
 Form logic shapes what the person sees while filling in the form. Per-answer automations decide what runs after they submit. Trigger Logic decides what runs with no form at all.
@@ -108,7 +108,7 @@ Steps are required by default. A skipped step counts as complete and runs its au
 
 The seven step types: Read and eSign, Content or Embed, File Upload, File Download, Appointment Block, Form Step, and Checklist.
 
-A **FLOW Cannon** emails a secure link to a published FLOW so the recipient can complete it without logging in. It needs the PLUS Bundle Power-Up, on top of FLOWs needing Pinnacle. Anyone holding the link can open the FLOW until it expires, so for sensitive FLOWs assign the FLOW directly, which requires login. Form Cannons work the same way for forms.
+A **FLOW Cannon** emails a secure link to a published FLOW so the recipient can complete it without logging in. It needs the PLUS Bundle Power-Up, on top of FLOWs needing Pinnacle. Anyone holding the link can open the FLOW until it expires, so for sensitive FLOWs assign the FLOW directly, which requires login. If expiry is off, the link stays valid. An optional password is not in the email and must be shared separately. Form Cannons work the same way for forms.
 
 ## How the pieces fit
 

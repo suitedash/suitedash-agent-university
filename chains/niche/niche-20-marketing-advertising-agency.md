@@ -29,8 +29,8 @@ An agency that sells tiered monthly retainers, such as SEO and content or paid a
 9. **Paid ads.** For ads management, bill a setup fee and then the monthly fee. Keep ad accounts owned by the client. Get launch approval before campaigns go live, and record budget changes in writing.
 10. **Fixed-price campaign.** For a fixed-price campaign, agree a statement of work, take a deposit, hold a kickoff, approve each deliverable with a set number of revision rounds, send the final invoice, and ask for a testimonial.
 11. **Failed payment.** If a payment fails, alert staff and start payment reminders, which stop when payment is received.
-12. **Upgrade.** A dashboard button or a staff action can offer a higher tier. When the new tier is accepted, swap the tier Circle so the old tier's billing stops and the new tier's billing starts, and adjust the deliverable tasks.
-13. **Ending.** When a retainer ends, move the client to "Alumni", stop open follow-ups, send an exit survey, and add them to a win-back audience.
+12. **Upgrade.** A dashboard button or a staff action can offer a higher tier. When the new tier is accepted, swap the tier Circle so the old tier's billing stops and the new tier's billing starts, and adjust the deliverable tasks. This works when the recurring billing is assigned to the tier Circles.
+13. **Ending.** When a retainer ends, remove the tier Circle and any outstanding Schedules, move the client to "Alumni", stop open follow-ups, send an exit survey, and add them to a win-back audience.
 
 ## What stays with a person
 

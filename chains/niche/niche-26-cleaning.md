@@ -21,7 +21,7 @@ A cleaning business that cleans homes, offices, or work sites, on a one-time or 
 1. **Service request.** An inquiry form collects the property details, the services wanted, and any preferred day or time. The confirmation says the business will check its schedule for the area and reply with a quote.
 2. **Quote.** Send an estimate that describes the size, condition, services, and frequency. Follow up if the quote has no reply after a few days.
 3. **Booking.** When the customer accepts, convert the prospect to a Client, send the portal invitation, and confirm the first visit. Record the agreed schedule and what each visit includes.
-4. **Before each visit.** Let the customer share access notes or special requests in the portal. Send an appointment confirmation and an arrival reminder, for example the day before with the arrival window, to customers who opted in to texts.
+4. **Before each visit.** Let the customer share access notes or special requests in the portal. Send an appointment confirmation and an arrival reminder, for example the day before with the arrival window, to customers who opted in to texts. SMS needs Twilio.
 5. **After each visit.** Record what was completed so the customer can see it in the portal. Send a visit completion notice where the customer opted in.
 6. **Billing.** Invoice after each visit, or on the agreed recurring schedule. List supplies, equipment rental, or extra time beyond the agreed scope as separate lines.
 7. **Recurring customers.** Keep the next visit for each recurring customer on the schedule. If a recurring customer's next visit is not scheduled, alert the owner.

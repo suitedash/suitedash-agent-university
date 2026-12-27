@@ -19,7 +19,7 @@ Where there is no editor, such as On-Demand Invoice Generators, the available pl
 
 Write placeholders in double curly brackets: `{{FirstName}}`, `{{CompanyName}}`. Do not use square brackets.
 
-A Custom Field's placeholder comes from its name: keep the letters and digits, capitalize the first letter of each word, join with no spaces, and wrap in double curly brackets. "Number of dependents" becomes `{{NumberOfDependents}}`. State the exact placeholder for a Custom Field your design creates. Never guess one for a field the owner already has unless you know its exact name.
+A Custom Field's placeholder comes from its name: keep the letters and digits, capitalize the first letter of each word, join with no spaces, and wrap in double curly brackets. "Number of dependents" becomes `{{NumberOfDependents}}`. Organization fields start with myOrganization, and Staff, Salesperson, and Coordinator fields start with Staff_, Salesperson_, and Coordinator_. State the exact placeholder for a Custom Field your design creates. Never guess one for a field the owner already has unless you know its exact name.
 
 ## Custom Fields default to Target scope
 

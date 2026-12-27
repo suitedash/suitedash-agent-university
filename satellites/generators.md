@@ -15,7 +15,7 @@ A Proposal Generator is not a Proposal. It is a factory that creates Proposals. 
 
 | Generator | What it creates |
 |---|---|
-| **On-Demand Invoice Generator** | A prepared Invoice assigned to the Target. Started by hand, by automation, or by a Kickoff Form |
+| **On-Demand Invoice Generator** | A prepared Invoice assigned to the Target. Started by hand, by automation, or by a Kickoff Form. Only for Clients. |
 | **Recurring Invoice Generator** | A new Invoice each cycle for each assigned client or Circle, until stopped |
 | **Accumulating Invoice Generator** | A running tab. Items are added as work happens, and each cycle rolls them into one Invoice and resets the tab |
 | **On-Demand Estimate Generator** | A prepared Estimate assigned to the Target |
@@ -32,7 +32,7 @@ A Proposal Generator is not a Proposal. It is a factory that creates Proposals. 
 
 | Generator | What it creates |
 |---|---|
-| **Project Generator** | A prepared Project with its settings and assignments, optionally with a Task Template. Can also run on a schedule. Only for Clients |
+| **Project Generator** | A prepared Project with its settings and assignments, optionally with a Task Template. Can also run on a schedule. Only for Clients. Scheduled generation requires at least one Client or Circle assigned. |
 | **Task Template** | Prepared Phases and Tasks created inside a Project, with due dates as Relative Dates from the Based-On Date |
 
 ## CRM and marketing Generators
@@ -50,7 +50,7 @@ A Proposal Generator is not a Proposal. It is a factory that creates Proposals. 
 | **Recurring Task Generator** | A blueprint Task copied into a new Task each cycle. Different from a Task Template, which builds structure inside Projects |
 | **Recurring Expense Generator** | A new one-time Expense each cycle |
 | **Quiz** | A personal Quiz for each assignment, frozen as it was when assigned, so later edits do not change what assigned people see |
-| **Schedule** | A personal set of timed steps for each Target added |
+| **Schedule** | A personal set of timed steps for each Target added. Only for Prospects and Clients. |
 
 ## Intake and onboarding Generators
 

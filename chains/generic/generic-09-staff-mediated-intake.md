@@ -16,7 +16,7 @@ Not every prospective client uses a link. They call, walk in, are referred, or a
 3. **Convergence.** Either way, the Target is in the CRM with the same intake automations run.
 4. **Intake actions.** Send a welcome email, set the Coordinator, apply a Follow-up Generator for touches such as a call in two days, and alert the owner. Cancel remaining Follow-ups when the person engages.
 5. **Qualification by staff.** If the person is sales-ready, they are a Prospect, and the template can send the portal invitation and add a Circle such as "Open Opportunities" with case-study pages. If they are early, they stay a Lead, with Follow-ups and Notes only, and no portal or Circle actions.
-6. **Same funnel.** Proposal, agreement, conversion to Client, Project, and onboarding follow [generic chain 01](generic-01-service-funnel.md). A Note can record how the person arrived, for reporting. Email External(s) can thank a referral partner.
+6. **Same funnel.** Proposal, conversion to Client, agreement, invoice, Project, and onboarding follow [generic chain 01](generic-01-service-funnel.md). A Note can record how the person arrived, for reporting. Email External(s) can thank a referral partner.
 
 ## Rules this example respects
 

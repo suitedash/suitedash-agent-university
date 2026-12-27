@@ -24,7 +24,7 @@ To run a Schedule for the same person again, remove and re-add them, because sen
 
 ## Rules this example respects
 
-- Projects and CRM Schedules come after the Client Role. Schedules list only Prospects and Clients.
+- Projects come after the Client Role. Schedules list only Prospects and Clients.
 - Negative Relative Dates need a future Based-On Date, so use the Custom Field date, not the generation date.
 
 ## Next

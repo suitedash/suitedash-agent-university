@@ -19,7 +19,7 @@ A business that sells scoped services: agencies, consultants, freelancers, coach
 6. **Approved.** Approving the proposal converts the Prospect to a Client. Move them from "Proposal Sent" to "Proposal Signed", send the portal invitation if they do not have access yet, and hand the Coordinator from sales to delivery.
 7. **Agreement.** Generate the service agreement with the Document Generator and add the person to a "Contract Reminder" Schedule.
 8. **Signed.** When the agreement is fully signed, remove the contract reminders and start the On-Demand Invoice Generator for the deposit or full amount.
-9. **Paid.** When the invoice is paid, start the Project Generator with its Task Template, apply the Folder Generator, add "In Delivery", and tell the client and staff. The Project is allowed because the person became a Client at approval.
+9. **Paid.** When the invoice is paid, start the Project Generator with its Task Template, apply the Folder Generator, move the client from "Proposal Signed" to "In Delivery", and tell the client and staff. The Project is allowed because the person became a Client at approval.
 10. **During delivery.** Phase and Task automations set in the Project Template send progress notes and internal nudges for every generated Project.
 11. **Completed.** When a generated Project completes, move the client from "In Delivery" to "Alumni", ask for a review, apply retention Follow-ups, and add them to a client newsletter Audience. For recurring work, use a Recurring Invoice Generator instead of one invoice.
 

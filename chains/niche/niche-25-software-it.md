@@ -25,9 +25,9 @@ An IT or managed services provider that sells monthly support plans, often price
 5. **Monthly service.** Bill the monthly plan on a recurring invoice, per client or for everyone in the tier Circle. For per-user pricing, update the user count when users are added or removed. Each cycle, create the maintenance tasks, such as patching, health checks, and backup verification, and a monthly service report task. Quarterly reviews can be scheduled as follow-ups.
 6. **Support tickets.** A support form in the portal lets existing clients open tickets. Route each ticket by category and tier, and confirm receipt with the expected response time. When staff resolve a ticket, they run a "Resolved" Auto-Template, since there is no ticket status trigger. The client then sees a short satisfaction question. An unhappy answer alerts staff.
 7. **Fixed-scope project.** For a project, the request leads to a scoping call and a statement of work, with half paid up front. Send milestone updates, get acceptance at go-live, invoice the final half, and track any warranty period, for example 30 days.
-8. **Prepaid hours.** For prepaid development or automation hours, the client buys a block at checkout and gives any needed data-use consent. Requests become tasks, hours are drawn from the balance, and reminders go out when the balance is low or the block is close to expiry.
+8. **Prepaid hours.** For prepaid development or automation hours, the client buys a block at checkout and gives any needed data-use consent. Staff turn requests into tasks. Track the prepaid hours by hand, because SuiteDash has no documented prepaid-hour balance, and do not promise automatic low-balance or expiry reminders from a balance.
 9. **Failed payment.** If a payment fails, alert staff and start payment reminders, which stop when payment is received.
-10. **Ending.** Plans may end with notice, for example 30 days. When a plan is cancelled, move the client to "Alumni", send an exit survey, add them to a win-back audience, and complete an access removal checklist.
+10. **Ending.** Plans may end with notice, for example 30 days. When a plan is cancelled, remove the tier Circle, outstanding Schedules, and remaining Follow-ups, move the client to "Alumni", send an exit survey, add them to a win-back audience, and complete an access removal checklist.
 
 ## What stays with a person
 
