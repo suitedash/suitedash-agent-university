@@ -2,7 +2,6 @@
 
 - Purpose: A worked example of how to set up SuiteDash for an event venue or conference space.
 - Last updated: Sunday, December 27, 2026 (Eastern)
-- Status: Private draft. Not published.
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the venue actually works.
 
@@ -22,7 +21,7 @@ A venue that rents space for private celebrations, hosts corporate meeting days,
 1. **Inquiry.** An event inquiry form asks for the event type, date, guest count, and budget. Record the event date in a date field. Add the inquiry to "New Prospect" and to an event type Circle such as "Event: Wedding" or "Event: Corporate".
 2. **Date check and booking.** Reply with availability and a link to book a walkthrough or call, or to book the time block. Follow up if nothing is booked.
 3. **Proposal.** After the conversation, send a proposal with the packages and add-ons. Move the record to "Proposal Sent" and follow up until the client decides.
-4. **Agreement.** When the proposal is approved, convert the prospect to a Client, move them to "Active Client", send the portal invitation, and send the rental or event agreement for e-signature.
+4. **Agreement.** When the proposal is approved, convert the prospect to a Client, send the portal invitation, and send the rental or event agreement for e-signature.
 5. **Deposit.** When the agreement is signed, send the deposit invoice, and any damage deposit if the venue charges one.
 6. **Planning project.** Create the event project with tasks counted from the event date. Move the client to "In Delivery". Collect planning details with a form, and request the insurance certificate if the venue requires one.
 7. **Countdown.** A countdown schedule on the event date sends the client reminders and invoices. For example, 30 days before, send a milestone invoice and confirm vendors. 14 days before, send the run of show to vendors. 7 days before, send the balance invoice and a final details form. The day before, send a reminder. Staff can use a day-of checklist.

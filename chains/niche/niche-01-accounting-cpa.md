@@ -2,7 +2,6 @@
 
 - Purpose: A worked example of how to set up SuiteDash for an accounting or CPA practice.
 - Last updated: Sunday, December 27, 2026 (Eastern)
-- Status: Private draft. Not published.
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the practice actually works.
 
@@ -23,7 +22,7 @@ A CPA practice that does seasonal, deadline-driven tax work for the same clients
 2. **Consultation.** The reply includes a booking link. Booking reminders go out before the consultation. After the call, a staff member decides whether the firm takes the client on.
 3. **Proposal.** For a good fit, send a proposal with the service options. Follow-up reminders go out on a set cadence and stop when the proposal is approved or declined.
 4. **Engagement letter.** When the proposal is approved, send the engagement letter for e-signature. Signature reminders stop once it is signed.
-5. **Becoming a client.** When the engagement letter is fully signed, convert the prospect to a Client, move them to "Active Client", send the portal invitation, and hand them to the assigned accountant. A prospect must become a Client before any project is created for them.
+5. **Becoming a client.** When the engagement letter is fully signed, convert the prospect to a Client, send the portal invitation, and hand them to the assigned accountant. A prospect must become a Client before any project is created for them.
 6. **Companies and people.** Set up business clients as Companies, with the owner as the Primary Contact who acts for the company. One person who owns several companies can switch between them, and between them and their own personal return, with the Profile Switcher. Invoices and projects for a company are assigned to that company.
 7. **Filing deadline.** Record each client's filing deadline in a date field. Use it as the anchor for the document chase, for example 90, 60, 30, and 7 days before the deadline, and for the due dates of the preparation tasks.
 8. **Document collection.** Send a file request for the documents the return needs, such as W-2s, 1099s, receipts, and prior returns, so sensitive files come through the portal instead of email.

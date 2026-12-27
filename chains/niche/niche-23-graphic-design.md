@@ -2,7 +2,6 @@
 
 - Purpose: A worked example of how to set up SuiteDash for a graphic design or branding studio.
 - Last updated: Sunday, December 27, 2026 (Eastern)
-- Status: Private draft. Not published.
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the studio actually works.
 

@@ -2,7 +2,6 @@
 
 - Purpose: A worked example of how to set up SuiteDash for a virtual assistant or virtual assistant agency.
 - Last updated: Sunday, December 27, 2026 (Eastern)
-- Status: Private draft. Not published.
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the business actually works.
 
@@ -24,7 +23,7 @@ A virtual assistant or small agency that sells monthly hour plans to business ow
 3. **Pick a plan and sign.** The plan form offers the monthly plans, for example 10, 20, or 40 hours. The choice sends the services agreement for e-signature. When it is signed, send the first invoice for that plan and convert the prospect to a Client.
 4. **Onboarding.** Send a welcome message and an onboarding checklist that covers giving the assistant access. Create a support project for the client's requests. Remind the client if an onboarding step stalls.
 5. **Access.** Ask clients to share access through a password manager with limited permissions and two-factor sign-in, not by email. A person checks that each shared login works.
-6. **Kickoff call.** Book a kickoff call to agree how the work will run. After it, move the client to active and schedule reviews.
+6. **Kickoff call.** Book a kickoff call to agree how the work will run. After it, schedule reviews.
 7. **Monthly hours.** Each time the monthly payment succeeds, set the plan's hours for the month. If the business carries unused hours over, track that by hand unless the account supports it.
 8. **Requests.** A request form in the portal opens a task for the assistant and sends the client a receipt. An urgent request alerts the assistant right away.
 9. **Extra hours.** When a request needs more hours than the plan includes, the assistant enters the extra hours and sends an approval. When the client signs the approval, bill the extra hours.

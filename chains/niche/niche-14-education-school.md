@@ -2,7 +2,6 @@
 
 - Purpose: A worked example of how to set up SuiteDash for a tutoring business, school, or training provider.
 - Last updated: Sunday, December 27, 2026 (Eastern)
-- Status: Private draft. Not published.
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the organization actually works.
 
@@ -23,7 +22,7 @@ A tutoring business where parents enroll students, a small school that admits st
 2. **Inquiry.** An enrollment inquiry form asks for grade level, subjects, and goals. Add the parent to "New Prospect" and send a link to book an assessment session. Some businesses charge for the assessment.
 3. **Assessment.** Send a reminder to the parent before the assessment. After it, record observations, and the tutor recommends a program, for example once, twice, or three times a week, or a lesson pack.
 4. **Recommendation.** Send a proposal with the recommended options. Move the record to "Proposal Sent" and follow up until the parent decides.
-5. **Enrollment agreement.** When the proposal is approved, convert the parent to a Client, move them to "Active Client", send the portal invitation, and send the enrollment agreement for e-signature.
+5. **Enrollment agreement.** When the proposal is approved, convert the parent to a Client, send the portal invitation, and send the enrollment agreement for e-signature.
 6. **Payment and onboarding.** Payment can be a prepaid lesson pack or a monthly plan. Send the student profile forms and a file request for recent report cards. Record the enrollment date and the semester start date. Book the recurring lessons.
 7. **Lessons.** Reminders go out before each lesson. After each lesson, log a note. SuiteDash has no documented attendance counter, so notes are the record of attendance.
 8. **Progress reports.** Count from the enrollment date. Each month, remind the tutor to write the report, generate it as a document that includes the student's details, and send it to the parent. Each quarter, send a link to book a parent conference.

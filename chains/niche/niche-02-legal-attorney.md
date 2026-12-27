@@ -2,7 +2,6 @@
 
 - Purpose: A worked example of how to set up SuiteDash for a law firm.
 - Last updated: Sunday, December 27, 2026 (Eastern)
-- Status: Private draft. Not published.
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the firm actually works.
 
@@ -23,7 +22,7 @@ A firm that handles matters such as estate planning, family law, or personal inj
 2. **Conflict check and review.** A staff member runs the conflict check and reviews the matter. If declined, tag the record and send a polite reply. If accepted, the staff member runs an "Accepted: New Matter" Auto-Template.
 3. **Consultation.** The inquiry reply can include a consultation booking link. Reminders go out before the consultation. The accept or decline decision can also happen after this meeting.
 4. **Fee agreement.** The acceptance Auto-Template sends the fee agreement or engagement letter for e-signature, starts signature reminders, and hands the matter to the responsible attorney. If a key deadline is already known, such as a statute of limitations date, record it in a date field.
-5. **Becoming a client.** When the fee agreement is fully signed, convert the prospect to a Client, move them to "Active Client", stop the signature reminders, and send the portal invitation.
+5. **Becoming a client.** When the fee agreement is fully signed, convert the prospect to a Client, stop the signature reminders, and send the portal invitation.
 6. **Opening the matter.** Create the matter project with phases that fit the practice, for example Investigation, Treatment Tracking, Demand, Negotiation, and Litigation for personal injury, or the firm's own estate planning stages. Create the matter folder structure. Send the detailed intake forms and a file request for documents such as records, reports, or photos.
 7. **Deadline watch.** Use the deadline date field to warn staff ahead of a statute of limitations date, for example 120, 90, and 30 days before. Court dates can use their own date fields and short reminder schedules. If a date moves, update the field and reset the reminder schedule by removing and adding it again.
 8. **Status updates.** As each project phase is completed, send the client a plain-language status note.

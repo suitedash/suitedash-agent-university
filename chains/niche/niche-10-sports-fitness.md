@@ -2,7 +2,6 @@
 
 - Purpose: A worked example of how to set up SuiteDash for a gym, studio, trainer, or sports program.
 - Last updated: Sunday, December 27, 2026 (Eastern)
-- Status: Private draft. Not published.
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the business actually works.
 
@@ -21,7 +20,7 @@ A fitness or sports business that sells personal training as session packs or mo
 
 1. **Free consult.** A booking form lets the prospective client book a free assessment or consult. Add them to "New Prospect" and send a reminder the day before.
 2. **Recommendation.** After the consult, record the findings. The coach recommends a package, either with a proposal showing the options or with a direct checkout link.
-3. **Purchase.** When a pack is purchased or a membership's first payment succeeds, convert the person to a Client and move them to "Active Client". Send the liability waiver for e-signature, with reminders until it is signed.
+3. **Purchase.** When a pack is purchased or a membership's first payment succeeds, convert the person to a Client. Send the liability waiver for e-signature, with reminders until it is signed.
 4. **Cleared to train.** When the waiver is signed, add the client to "Cleared to Train" and to a package Circle such as "1-on-1 Training", "Small Group", or "Online Coaching". Send the portal invitation. Send onboarding forms such as a fitness assessment and health history, and record baseline measurements and the start date. Health information stays on the client record and is not shown in shared portal content.
 5. **Session tracking for packs.** SuiteDash has no documented session counter, so use a checklist with one item per session in the pack. Staff check off each completed session. When the checklist is completed, send a renewal offer. A renewed pack gets a fresh checklist.
 6. **Sessions.** Booking reminders go out before each session, for example an email the day before and a text two hours before where texting is set up. After each session, log a note, update the last visit date, and check off the session for pack clients.

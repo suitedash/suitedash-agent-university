@@ -2,7 +2,6 @@
 
 - Purpose: A worked example of how to set up SuiteDash for a web design or digital agency.
 - Last updated: Sunday, December 27, 2026 (Eastern)
-- Status: Private draft. Not published.
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the studio actually works.
 
@@ -22,7 +21,7 @@ A web design or development studio that sells scoped site builds, usually deposi
 1. **Inquiry.** An intake form asks for budget range, timeline, and site type. Add the inquiry to "New Prospect" and to a site type Circle such as "Basic Site", "Business Site", or "E-Commerce". A budget below the studio's minimum can go to a long-term nurture audience instead of a proposal.
 2. **Discovery.** The discovery call is a person's decision point. After it, the coordinator marks the inquiry qualified, or a booking form sits ahead of it.
 3. **Proposal.** Send a proposal with the package tiers. The site type Circle can control which tier the prospect sees. Move the record to "Proposal Sent" and follow up on a set cadence until the proposal is approved or declined.
-4. **Becoming a client.** When the proposal is approved, convert the prospect to a Client, move them to "Active Client", send the portal invitation, and hand them from sales to the project manager.
+4. **Becoming a client.** When the proposal is approved, convert the prospect to a Client, send the portal invitation, and hand them from sales to the project manager.
 5. **Agreement and deposit.** Send the web development agreement for e-signature, with reminders. When it is signed, send the deposit invoice, for example 50 percent.
 6. **Build kickoff.** When the deposit is paid, create the build project with phases such as Discovery and Wireframes, Design Mockups, Development, Content Integration, and QA and Launch. Create the client folder, send the brand questionnaire, and request logos and assets. Move the client to "In Delivery".
 7. **Approval checkpoints.** When the design mockups phase, and later the QA and launch phase, is completed, send an approval form and move the client to "Awaiting Approval", with reminders if the approval is late. If approved, clear "Awaiting Approval" and continue. If changes are requested, record the notes and schedule a revision call. A staff dashboard filtered on "Awaiting Approval" shows stalled approvals.

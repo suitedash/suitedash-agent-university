@@ -2,7 +2,6 @@
 
 - Purpose: A worked example of how to set up SuiteDash for a tax preparation business.
 - Last updated: Sunday, December 27, 2026 (Eastern)
-- Status: Private draft. Not published.
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the business actually works.
 
@@ -22,7 +21,7 @@ A tax preparation business that prepares individual returns each season, prepare
 
 1. **Season start.** In January, invite last year's clients to return. New clients use an inquiry form. If the inquiry mentions an upcoming deadline or a tax notice, flag it for priority.
 2. **Engagement letter.** Send the engagement letter for e-signature. For business returns, a deposit can be invoiced on signing.
-3. **Becoming a client.** When the engagement letter is signed, convert the prospect to a Client, move them to "Active Client", and send the portal invitation.
+3. **Becoming a client.** When the engagement letter is signed, convert the prospect to a Client and send the portal invitation.
 4. **Organizer and uploads.** Send the organizer and a file request for tax forms such as W-2s and 1099s, or books and documents for a business return. Record the filing deadline in a date field, and send reminders ahead of it while documents are still missing.
 5. **Preparation and review.** Track each return through preparation and review, for example with step Circles, so staff can see which returns are waiting on documents, in preparation, or waiting on client sign-off.
 6. **Fee and payment.** Confirm the exact fee and send the invoice. Payment is usually collected before filing.

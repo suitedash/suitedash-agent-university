@@ -1,0 +1,20 @@
+# Agent University: what changed
+
+- Purpose: A dated list of changes to the Agent University files, newest first.
+- Last updated: Sunday, December 27, 2026 (Eastern)
+
+## Sunday, December 27, 2026 (Eastern)
+
+- Added [the bridge](bridge.md), which routes an agent from what the owner said to the satellites and chains that fit, and states the proposal rules.
+- Added the [satellite index](satellites/index.md) and 12 architect topic files: [The architect mindset](satellites/architect-mindset.md), [Entry Points](satellites/entry-points.md), [The CRM model](satellites/crm-model.md), [Circles](satellites/circles.md), [Portal Content](satellites/portal-content.md), [Custom Menus](satellites/custom-menus.md), [The Automation Model](satellites/automation-model.md), [Automation Triggers](satellites/automation-triggers.md), [Automation Actions](satellites/automation-actions.md), [Generators](satellites/generators.md), [The Template Library](satellites/template-library.md), and [Dynamic Data](satellites/dynamic-data.md).
+- Added the [chain index](chains/index.md), covering the 10 generic chains and the 29 niche chains.
+- Added the 10 generic chains under `chains/generic/`.
+- Earlier the same day, the [start page](start.md), the [niche chain index](chains/niche/index.md), and the 29 niche chains were added to the repo.
+
+Added [the RSS feed](feed.xml), which lists changes to Agent University.
+
+## Next
+
+- [Start page](start.md)
+- [The bridge](bridge.md)
+- [RSS feed](feed.xml)

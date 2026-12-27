@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Agent University updates</title>
+    <link>https://suitedash.com/ai-context/agent-university/</link>
+    <description>Changes to Agent University, the free public training that teaches an outside agent how to assemble SuiteDash for an owner's business.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 27 Dec 2026 16:00:00 -0500</lastBuildDate>
+    <atom:link href="https://suitedash.com/ai-context/agent-university/feed.xml" rel="self" type="application/rss+xml"/>
+    <generator>Agent University</generator>
+    <item>
+      <title>Added the bridge, the architect topic files, the generic chains, and the update feed</title>
+      <link>https://suitedash.com/ai-context/agent-university/what-changed.md</link>
+      <guid isPermaLink="false">2026-12-27-01</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 -0500</pubDate>
+      <category>bridge</category>
+      <category>satellite</category>
+      <category>chain</category>
+      <category>what-changed</category>
+      <description>Added the bridge, the satellite index and 12 architect topic files, the chain index, and the 10 generic chains. Added this feed, and the what-changed page now lists these additions and links to the feed. Niche chains that told an agent to move someone to a Circle named "Active Client" no longer do, because a Circle is never named Active, Inactive, or "Active Client". Agents should re-read the start page, the bridge, the what-changed page, and any niche chain they use.</description>
+    </item>
+  </channel>
+</rss>

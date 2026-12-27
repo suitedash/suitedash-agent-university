@@ -2,7 +2,6 @@
 
 - Purpose: A worked example of how to set up SuiteDash for a contractor, remodeler, or property manager.
 - Last updated: Sunday, December 27, 2026 (Eastern)
-- Status: Private draft. Not published.
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the business actually works.
 
@@ -24,7 +23,7 @@ A contractor or home services business that sells quoted jobs, sometimes with a 
 3. **Estimate.** Send the estimate with materials and labor line items. Move the record to "Estimate Sent" and follow up on a set cadence until the estimate is approved.
 4. **Paid design, if offered.** Some remodelers sell a design stage first. The design agreement is signed, the design fee is invoiced, and payment opens the design project. The design is then priced into the construction contract.
 5. **Contract.** When the estimate is approved, stop the estimate follow-ups and send the contract and scope for e-signature, with signature reminders.
-6. **Becoming a client.** When the contract is signed, convert the prospect to a Client, move them to "Active Client", send the portal invitation, hand the job from the estimator to the production lead, and send the deposit invoice.
+6. **Becoming a client.** When the contract is signed, convert the prospect to a Client, send the portal invitation, hand the job from the estimator to the production lead, and send the deposit invoice.
 7. **Starting the job.** When the deposit is paid, create the job project. Anchor task due dates on the desired start date, with phases such as Permits and Planning, Demo, Rough-In, Framing, Finishes, Final Inspection, and Punch List. Create the job folder, move the client to "In Delivery", and notify subcontractors and vendors of the schedule.
 8. **Progress payments.** When a milestone phase is completed, send that milestone's invoice and a progress note, for example 30 percent after rough-in, 30 percent after finishes, and 10 percent at the punch list. Each invoice template holds a fixed amount, so variable amounts need a staff edit or separate templates per tier.
 9. **Change orders.** Record the change and its price, send it for signature, and bill it once the work is done.

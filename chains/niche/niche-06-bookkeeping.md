@@ -2,7 +2,6 @@
 
 - Purpose: A worked example of how to set up SuiteDash for a bookkeeping business.
 - Last updated: Sunday, December 27, 2026 (Eastern)
-- Status: Private draft. Not published.
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the business actually works.
 
@@ -23,7 +22,7 @@ A bookkeeping business that serves small businesses on a monthly retainer, takes
 2. **Consultation.** The reply includes a booking link. After the call, a staff member decides on the fit and the service.
 3. **Proposal.** Send a proposal with the monthly tiers or the catch-up scope. Follow-up reminders stop when the proposal is approved or declined.
 4. **Engagement letter.** When the proposal is approved, send the engagement letter for e-signature.
-5. **Becoming a client.** When the engagement letter is fully signed, convert the prospect to a Client, move them to "Active Client", and send the portal invitation. Set up the business as a Company with the owner as Primary Contact.
+5. **Becoming a client.** When the engagement letter is fully signed, convert the prospect to a Client and send the portal invitation. Set up the business as a Company with the owner as Primary Contact.
 6. **Onboarding.** Send an onboarding form and a file request for access details and past records. Ask clients to share access through a secure method rather than sending passwords by email. Create the client folder structure.
 7. **Monthly cycle.** Bill the monthly retainer on a recurring invoice, per client or for everyone in the "Monthly Bookkeeping" Circle. Create each month's close tasks on a recurring schedule, such as collect documents, reconcile, review, and send reports.
 8. **Monthly documents.** Each cycle, send a file request for statements and receipts if the client provides them. When the monthly reports are ready, place them in the client's shared folder and let the client know.

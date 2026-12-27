@@ -2,7 +2,6 @@
 
 - Purpose: A worked example of how to set up SuiteDash for a marketing or advertising agency.
 - Last updated: Sunday, December 27, 2026 (Eastern)
-- Status: Private draft. Not published.
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the agency actually works.
 
@@ -22,7 +21,7 @@ An agency that sells tiered monthly retainers, such as SEO and content or paid a
 1. **Inquiry.** An intake form asks which services the prospect needs and their monthly budget. Add the inquiry to "New Prospect" and tag the service interests. A budget below the retainer minimum can go to a nurture audience. The reply nudges the prospect to book a strategy call.
 2. **Strategy call.** After the call, the strategist marks the prospect qualified.
 3. **Proposal.** Send a proposal with the tiers, for example Starter, Growth, and Scale. Move the record to "Proposal Sent" and follow up until the prospect decides.
-4. **Tier chosen.** When the proposal is signed, the platform records which tier was chosen. Convert the prospect to a Client, move them to "Active Client" and to the tier Circle, send the portal invitation, and hand them to the account manager.
+4. **Tier chosen.** When the proposal is signed, the platform records which tier was chosen. Convert the prospect to a Client, add them to the tier Circle, send the portal invitation, and hand them to the account manager.
 5. **Retainer agreement.** Send the retainer agreement for e-signature, with reminders that stop when it is signed. The agreement can state the minimum term and notice period.
 6. **Onboarding.** Send the brand intake form and a file request for assets and access. Ask clients to share account access securely rather than by email. Create the client folder and an onboarding checklist. When the checklist is completed, alert staff that delivery can start.
 7. **Monthly cycle.** Bill the tier's monthly fee on a recurring invoice, per client or for everyone in the tier Circle. Each cycle, create that month's deliverable tasks, such as content creation, ad management, and reporting, and a monthly client report task.
