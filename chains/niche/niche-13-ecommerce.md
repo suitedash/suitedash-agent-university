@@ -23,7 +23,7 @@ An online seller that takes custom or made-to-order orders, sells wholesale to b
 4. **Proof.** When the deposit is paid, create the production project and send the proof for approval through the portal. Ask the customer to approve or request changes, and remind them if the proof waits too long.
 5. **Production and balance.** After approval, production runs. Before shipping, send the balance invoice, for example the remaining 50 percent. When it is paid, ship the order and share tracking.
 6. **Wholesale application.** A wholesale application form collects the business details. A staff member approves the account, and the approved buyer gets portal access and the order sheet.
-7. **Wholesale orders.** The buyer fills in the order sheet. After staff approve the order, send the invoice. Prepaid buyers pay by card or bank transfer. Buyers who have paid on time several times may be offered terms, such as Net 30.
+7. **Wholesale orders.** The buyer fills in the order sheet. After staff approve the order, convert the buyer to a Client before sending the invoice, because an Invoice needs the Client Role, then send the invoice. Prepaid buyers pay by card or bank transfer. Buyers who have paid on time several times may be offered terms, such as Net 30.
 8. **Reorders.** Remind wholesale accounts when they usually reorder, and make reordering easy from the portal.
 9. **Subscription box.** A club checkout form signs the customer up with consent to the renewal terms. Each successful payment starts that cycle's box. If a payment fails, ask the customer to update the card. A cancel form ends the subscription online.
 10. **After delivery.** Ask for a review, and add customers to an audience for new products and seasonal offers.
