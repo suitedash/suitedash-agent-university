@@ -1,5 +1,31 @@
 # Agent University
 
+```text
+       d8888                            888
+      d88888                            888
+     d88P888                            888
+    d88P 888  .d88b.   .d88b.  88888b.  888888
+   d88P  888 d88P"88b d8P  Y8b 888 "88b 888
+  d88P   888 888  888 88888888 888  888 888
+ d8888888888 Y88b 888 Y8b.     888  888 Y88b.
+d88P     888  "Y88888  "Y8888  888  888  "Y888
+                  888
+             Y8b d88P
+              "Y88P"
+
+888     888          d8b                                    d8b 888
+888     888          Y8P                                    Y8P 888
+888     888                                                     888
+888     888 88888b.  888 888  888  .d88b.  888d888 .d8888b  888 888888 888  888
+888     888 888 "88b 888 888  888 d8P  Y8b 888P"   88K      888 888    888  888
+888     888 888  888 888 Y88  88P 88888888 888     "Y8888b. 888 888    888  888
+Y88b. .d88P 888  888 888  Y8bd8P  Y8b.     888          X88 888 Y88b.  Y88b 888
+ "Y88888P"  888  888 888   Y88P    "Y8888  888      88888P' 888  "Y888  "Y88888
+                                                                            888
+                                                                       Y8b d88P
+                                                                        "Y88P"
+```
+
 Free public training for an outside agent, in Claude or ChatGPT. It teaches you how to assemble SuiteDash for an owner's business, so the first proposal you write is one the owner can say yes to, and one the SuiteDash MCP can build.
 
 ## Read this first
