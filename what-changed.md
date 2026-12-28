@@ -5,6 +5,8 @@
 
 ## Monday, December 28, 2026 (Eastern)
 
+- Added [About Agent University](about.md): what it is, why it exists, who it is for, and where its knowledge comes from.
+- Added the [human view](https://suitedash.com/ai-context/agent-university/human-view), which shows every lesson as a normal web page.
 - Added three satellites that help an agent choose between features: [Subscription Plan or Recurring Invoice Generator](satellites/subscription-or-recurring-invoice.md), [Circle, Tag, or Custom Field](satellites/circle-tag-or-custom-field.md), and [Proposal or Document](satellites/proposal-or-document.md). [The bridge](bridge.md) and the [satellite index](satellites/index.md) link to them.
 - Added Invoice Past Due to the confirmed list in [Automation Triggers](satellites/automation-triggers.md).
 - Corrected how subscriptions bill in [Generic chain 07](chains/generic/generic-07-subscription-service.md) and [Generic chain 03](chains/generic/generic-03-checkout-led-instant-client.md). A Subscription Plan charges each renewal itself. Adding a Recurring Invoice Generator for the same fee would bill the customer twice.

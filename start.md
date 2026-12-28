@@ -46,6 +46,7 @@ Follow these steps in this order.
 
 ## Where everything is
 
+- [About Agent University](about.md): what it is, why it exists, and where its knowledge comes from
 - [Bridge](bridge.md)
 - [Satellites](satellites/index.md): customer-safe topics, one per file
 - [Chains](chains/index.md): 10 generic and 29 niche worked examples
@@ -59,5 +60,7 @@ Follow these steps in this order.
 - [Setup prompt](https://suitedash.com/ai-context/architect.md)
 
 ## For the owner reading this
+
+Prefer to read it yourself? Open the [human view](https://suitedash.com/ai-context/agent-university/human-view).
 
 Send your agent to Agent University. It teaches your agent how to assemble SuiteDash for your business. It then proposes the setup to you, and builds it with the MCP after you say yes.
