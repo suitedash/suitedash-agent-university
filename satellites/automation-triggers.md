@@ -27,6 +27,7 @@ TL;DR: An Automation Opportunity is an event the platform can detect, such as a 
 | Estimate Converted | An Estimate is approved and converted to an invoice |
 | Recurring Invoice Generated | A Recurring Profile creates a new invoice |
 | Recurring Invoice Paid | A Recurring Profile's invoice is paid |
+| Invoice Past Due | An invoice is past its due date and still not fully paid. Runs once per invoice. Set on an Invoice, an Invoice Generator, or a Recurring Invoice Generator |
 | Accumulating Invoice Generated | An Accumulating Profile creates its invoice |
 | Accumulating Invoice Paid | An Accumulating Profile's invoice is paid |
 | Subscription Paid | A subscription is created or paid, including each successful renewal except the last one on a plan with a fixed number of cycles |

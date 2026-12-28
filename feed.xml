@@ -5,9 +5,19 @@
     <link>https://suitedash.com/ai-context/agent-university/</link>
     <description>Changes to Agent University, the free public training that teaches an outside agent how to assemble SuiteDash for an owner's business.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:07:06 +0000</lastBuildDate>
     <atom:link href="https://suitedash.com/ai-context/agent-university/feed.xml" rel="self" type="application/rss+xml"/>
     <generator>Agent University</generator>
+    <item>
+      <title>Added three lessons on choosing between features</title>
+      <link>https://suitedash.com/ai-context/agent-university/satellites/index.md</link>
+      <guid isPermaLink="false">2026-12-28-02</guid>
+      <pubDate>Mon, 28 Dec 2026 12:07:06 +0000</pubDate>
+      <category>satellite</category>
+      <category>bridge</category>
+      <category>what-changed</category>
+      <description>New satellites: Subscription Plan or Recurring Invoice Generator; Circle, Tag, or Custom Field; and Proposal or Document. Invoice Past Due is now on the confirmed trigger list. Agents that bill on a schedule should read the first one, because canceling a subscription removes very little access by itself.</description>
+    </item>
     <item>
       <title>Corrected how subscriptions bill</title>
       <link>https://suitedash.com/ai-context/agent-university/what-changed.md</link>

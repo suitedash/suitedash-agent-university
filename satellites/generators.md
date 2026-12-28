@@ -1,7 +1,7 @@
 # Generators: the factories that create records
 
 - Purpose: Explains what a SuiteDash Generator is, lists the Generators, how they are started, and the naming rules for Proposals and Documents.
-- Last updated: Sunday, December 27, 2026 (Eastern)
+- Last updated: Monday, December 28, 2026 (Eastern)
 
 TL;DR: A Generator is a blueprint that waits unchanged and creates a new record each time it is started, filled with the Target's data. Use the Dynamic Proposal Generator for automated proposals, and the Document Generator for anything that gets signed.
 
@@ -87,6 +87,8 @@ A Proposal Generator is not a Proposal. It is a factory that creates Proposals. 
 ## Next
 
 - [Satellite index](index.md)
+- [Subscription Plan or Recurring Invoice Generator](subscription-or-recurring-invoice.md)
+- [Proposal or Document](proposal-or-document.md)
 - [The Automation Model](automation-model.md)
 - [Automation Actions](automation-actions.md)
 - [The Template Library](template-library.md)

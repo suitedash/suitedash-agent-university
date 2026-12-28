@@ -1,7 +1,7 @@
 # Circles: the permissioning model behind the experience
 
 - Purpose: Explains what SuiteDash Circles are, who can be in them, the Type, Step, and Utility uses, and everything Circles control.
-- Last updated: Sunday, December 27, 2026 (Eastern)
+- Last updated: Monday, December 28, 2026 (Eastern)
 
 TL;DR: Circles are SuiteDash's group permissioning structure. Build the experience around Circles before anyone arrives, then move people in and out of Circles as they move through the workflow. Use Type Circles for what a client is here for and Step Circles for where they are now. Only Prospects and Clients can be in Circles.
 
@@ -95,6 +95,7 @@ Name Type Circles for the service and Step Circles in the "X Step N" style. Neve
 ## Next
 
 - [Satellite index](index.md)
+- [Circle, Tag, or Custom Field](circle-tag-or-custom-field.md)
 - [The architect mindset](architect-mindset.md)
 - [Portal Content](portal-content.md)
 - [Custom Menus](custom-menus.md)
