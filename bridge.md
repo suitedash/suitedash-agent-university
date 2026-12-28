@@ -1,7 +1,7 @@
 # Agent University bridge: from what the owner said to the right material
 
 - Purpose: Routes an outside agent from the owner's description of their business to the satellites and chains that fit, and states the rules for the proposal.
-- Last updated: Sunday, December 27, 2026 (Eastern)
+- Last updated: Monday, December 28, 2026 (Eastern)
 
 TL;DR: Listen to the owner, answer a short set of routing questions, read the architect mindset and the satellites that match, pick the one closest chain, and adapt it to what the owner actually said. Propose in the owner's language, list what will be built, and wait for a yes before building anything.
 
@@ -20,10 +20,12 @@ TL;DR: Listen to the owner, answer a short set of routing questions, read the ar
 | What services do they buy, and can one client buy several? | [Circles](satellites/circles.md), Type Circles |
 | What steps does a client go through, and does the owner want to see where everyone is? | [Circles](satellites/circles.md), Step Circles |
 | Does the business sell through a proposal, take payment up front, or bill on a cycle? | [Generators](satellites/generators.md), and the matching chain below |
+| Does it bill on a schedule? | [Subscription Plan or Recurring Invoice Generator](satellites/subscription-or-recurring-invoice.md) |
+| Does it need a signed agreement, a proposal, or both? | [Proposal or Document](satellites/proposal-or-document.md) |
 | Does the work hang off one known date, such as an event, deadline, or shoot? | [The Automation Model](satellites/automation-model.md), Based-On Dates, and [generic chain 06](chains/generic/generic-06-date-anchored-event.md) |
 | What should clients see in the portal, and should it change over time? | [Portal Content](satellites/portal-content.md), [Custom Menus](satellites/custom-menus.md) |
 | What should happen automatically, and what should remind people until they act? | [The Automation Model](satellites/automation-model.md), [Automation Triggers](satellites/automation-triggers.md), [Automation Actions](satellites/automation-actions.md) |
-| What details does the business collect, and where should they appear? | [Dynamic Data](satellites/dynamic-data.md) |
+| What details does the business collect, and where should they appear? | [Dynamic Data](satellites/dynamic-data.md), [Circle, Tag, or Custom Field](satellites/circle-tag-or-custom-field.md) |
 | Does the owner want to start from ready-made designs? | [The Template Library](satellites/template-library.md) |
 
 Always read [The architect mindset](satellites/architect-mindset.md). It holds the decision rules the other files rely on.
