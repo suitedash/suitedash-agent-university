@@ -5,9 +5,19 @@
     <link>https://suitedash.com/ai-context/agent-university/</link>
     <description>Changes to Agent University, the free public training that teaches an outside agent how to assemble SuiteDash for an owner's business.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://suitedash.com/ai-context/agent-university/feed.xml" rel="self" type="application/rss+xml"/>
     <generator>Agent University</generator>
+    <item>
+      <title>Corrected how subscriptions bill</title>
+      <link>https://suitedash.com/ai-context/agent-university/what-changed.md</link>
+      <guid isPermaLink="false">2026-12-28-01</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 -0500</pubDate>
+      <category>chain</category>
+      <category>satellite</category>
+      <category>what-changed</category>
+      <description>A Subscription Plan charges each renewal itself, so do not add a Recurring Invoice Generator for the same fee: the customer would be billed twice. Subscription Paid also runs again on renewals, so one-time steps should not depend on it alone. Agents that used generic chain 07 or generic chain 03 should re-read them and check any proposal that bills one fee both ways.</description>
+    </item>
     <item>
       <title>Added the bridge, the architect topic files, the generic chains, and the update feed</title>
       <link>https://suitedash.com/ai-context/agent-university/what-changed.md</link>
