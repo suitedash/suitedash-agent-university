@@ -1,7 +1,7 @@
 # The Automation Model: how SuiteDash workflows run
 
 - Purpose: Explains the machinery that runs SuiteDash workflows: Automation Opportunities, the Target variable, timing with Based-On Dates, Auto-Templates, Schedules, and FLOWs.
-- Last updated: Sunday, December 27, 2026 (Eastern)
+- Last updated: Monday, December 28, 2026 (Eastern)
 
 TL;DR: An Automation Opportunity is any event the platform can detect, and automations attached to it run when it happens. Everything is configured except who the Target is, so one setup runs for everyone. Timing hangs off a Based-On Date with Relative Dates before or after it. Auto-Templates package automations, Schedules time them, and FLOWs guide a person through steps.
 
@@ -119,7 +119,6 @@ A **FLOW Cannon** emails a secure link to a published FLOW so the recipient can 
 ## Not yet confirmed
 
 - Whether removing and re-adding a Target to a Dynamic Schedule after a rescheduled appointment picks up the new date.
-- Whether Subscription Paid fires on renewal payments.
 - Which scheduled items besides appointments pass a per-Target Based-On Date.
 
 ## Next

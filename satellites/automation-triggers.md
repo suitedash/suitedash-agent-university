@@ -1,7 +1,7 @@
 # Automation Triggers: the Automation Opportunities
 
 - Purpose: Lists the events in SuiteDash that can start automations, grouped by area, with the patterns that help an agent choose the right one.
-- Last updated: Sunday, December 27, 2026 (Eastern)
+- Last updated: Monday, December 28, 2026 (Eastern)
 
 TL;DR: An Automation Opportunity is an event the platform can detect, such as a payment, a signature, a booking, or a form submission. Prefer triggers set on a Generator or Template, so one setup covers every record it creates. Use only triggers on this list.
 
@@ -29,8 +29,8 @@ TL;DR: An Automation Opportunity is an event the platform can detect, such as a 
 | Recurring Invoice Paid | A Recurring Profile's invoice is paid |
 | Accumulating Invoice Generated | An Accumulating Profile creates its invoice |
 | Accumulating Invoice Paid | An Accumulating Profile's invoice is paid |
-| Subscription Paid | A subscription is created or paid |
-| Subscription Expired | A subscription reaches its end |
+| Subscription Paid | A subscription is created or paid, including each successful renewal except the last one on a plan with a fixed number of cycles |
+| Subscription Expired | A subscription reaches its end, when the last charge of a fixed number of cycles goes through |
 | Subscription Canceled | A subscription is canceled |
 | Subscription Unpaid | A subscription payment fails |
 | Item Purchased | An invoice containing the Saved Item is paid. Also on estimate approval or proposal signing |

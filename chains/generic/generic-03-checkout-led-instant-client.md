@@ -1,7 +1,7 @@
 # Generic chain 03: Checkout-Led Instant Client
 
 - Purpose: A worked example of a business that takes payment at the door, then onboards and delivers right away.
-- Last updated: Sunday, December 27, 2026 (Eastern)
+- Last updated: Monday, December 28, 2026 (Eastern)
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the business actually works.
 
@@ -17,7 +17,7 @@ Productized services and anything sold from a price list: fixed packages, audits
 4. **First login.** When the Client confirms the account and logs in, start the Project Generator with its Task Template. Waiting for first login makes sure the conversion has already happened. When the Project is generated, alert the team and add "In Delivery".
 5. **Onboarding complete.** When the Checklist is completed, remove "New Client" so the welcome Start Page ends. If a Checklist Item is marked stuck, email the client and alert staff.
 6. **Delivery and wrap.** Phase and Task automations carry progress notes. When the generated Project completes, move the client to "Alumni", ask for a review, apply retention Follow-ups, and add them to a cross-sell Audience.
-7. **Recurring branch.** For subscriptions or retainers, each Recurring Invoice Paid can start the next cycle of delivery. If a subscription payment fails, alert staff and add the client to a payment recovery Schedule. When payment clears, remove them. On cancellation or expiry, remove member Circles, remove them from any held Schedules, cancel remaining Follow-ups, and move them to "Alumni".
+7. **Recurring branch.** For a Subscription Plan, each renewal runs Subscription Paid, which can start the next cycle of delivery. For a retainer billed by a Recurring Invoice Generator, use Recurring Invoice Paid. Never use both to bill the same fee, because the client would be billed twice. Because Subscription Paid repeats, keep the one-time onboarding steps above from running again on renewals. If a subscription payment fails, alert staff and add the client to a payment recovery Schedule. When payment clears, remove them. On cancellation or expiry, remove member Circles, remove them from any held Schedules, cancel remaining Follow-ups, and move them to "Alumni".
 
 ## Rules this example respects
 

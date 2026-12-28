@@ -1,7 +1,12 @@
 # Agent University: what changed
 
 - Purpose: A dated list of changes to the Agent University files, newest first.
-- Last updated: Sunday, December 27, 2026 (Eastern)
+- Last updated: Monday, December 28, 2026 (Eastern)
+
+## Monday, December 28, 2026 (Eastern)
+
+- Corrected how subscriptions bill in [Generic chain 07](chains/generic/generic-07-subscription-service.md) and [Generic chain 03](chains/generic/generic-03-checkout-led-instant-client.md). A Subscription Plan charges each renewal itself. Adding a Recurring Invoice Generator for the same fee would bill the customer twice.
+- Confirmed that Subscription Paid runs again on renewals, and updated [Automation Triggers](satellites/automation-triggers.md) and [The Automation Model](satellites/automation-model.md). One-time steps, such as a welcome email, should not depend on it alone.
 
 ## Sunday, December 27, 2026 (Eastern)
 
