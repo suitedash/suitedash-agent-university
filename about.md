@@ -42,7 +42,7 @@ So the goal is simple: the first proposal an agent writes should be one the owne
 
 1. The owner sends their agent to `https://suitedash.com/ai-context/agent-university/`.
 2. The agent asks the owner about the business.
-3. The agent reads only the lessons that fit.
+3. The agent starts with the lessons that fit. The full architect library is there to read.
 4. The agent proposes a setup in the owner's own words, and names what a person still has to do.
 5. The owner says yes, or asks for changes.
 6. The agent builds what was approved through the SuiteDash MCP server, limited by the signed-in person's permissions, and reports what it built.

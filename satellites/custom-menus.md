@@ -1,55 +1,89 @@
 # Custom Menus: navigation as part of the designed experience
 
 - Purpose: Explains how SuiteDash menus are arranged, renamed, shown by Role and Circle, built dynamically, and used to start automations.
-- Last updated: Sunday, December 27, 2026 (Eastern)
+- Last updated: Tuesday, December 29, 2026 (Eastern)
 
 TL;DR: Menus are part of the experience each Circle gets. Items can be reordered, renamed, and shown or hidden by Role and Circle. Some menus are built by the platform and cannot be controlled by hand. New menu items need the Thrive or Pinnacle plan.
 
+The text below is the full architect guidance for this topic, sanitized for public reading. Internal notes were removed; nothing else was summarized away.
+
+> **Source:** Mike's First Principles training transcript (Custom Menus video),
+> dumped 2026-08-13. Custom Menus are the navigation layer of the per-Target
+> experience - closely aligned with Dashboards/Pages ([portal-content](portal-content.md)) and driven
+> by the same Role/Circle machinery ([circles](circles.md)).
+>
+> **Status:** Core captured - complete topic coverage from the video.
+
 ## What Custom Menus can do
 
-- Reorder items by drag and drop.
-- Rename any item to match the business's own words.
-- Translate the menu. Menu translation is separate from the platform's Translation Tool, so both are set up.
-- Create new menu items and submenu items, as links or as no-code actions.
-- Control who sees each item by Role and Circle.
-- Make an item start an Auto-Template when clicked.
+- **Reposition** menu items - drag & drop, reflected in real time
+- **Relabel** any menu item (edit pencil) - alternative names for your business vocabulary
+- **Translate** - the entire menu can be translated, BUT menu translation is **separate
+  from the platform's Translation Tool** - the two are not connected; you work in both
+- **Create new Menu Items & Submenu Items** (+ icon) - links or no-code actions
+- **Control visibility** per item by Roles and Circles
+- **No-code click options** - menu items that trigger Auto-Templates (see below)
 
-## Plan requirement
+## Plan gating (design-critical)
 
-Creating new menu items needs the Thrive or Pinnacle plan. On the Start plan, existing items can be reordered and renamed, but not added. If the owner's plan is unknown, say that new menu items need Thrive or Pinnacle, or use Button Blocks on a page instead.
+**Creating NEW menu items requires the Thrive or Pinnacle plan.** On the Start plan you
+can **reorder and rename** existing items but cannot create new ones. The Workflow
+Designer must not propose custom menu items for Start-plan users without flagging the
+plan requirement.
 
-## Parent items with submenus
+## Top-Level vs. Submenu Items (and the # rule)
 
-A parent item that has submenus only opens and closes them. Its own link does not fire. This is so that on a phone, tapping the parent can reveal the submenu. If a real address is put on such a parent, the platform turns that link off. Removing the submenu makes the parent link work again. Mention this so nobody thinks the link is broken. Use `#` as the link for a parent with submenus.
+- Top-Level Menu Items = what you see first; Submenu Items = what opens under them.
+- **A parent item with submenus is ONLY an opener/closer - its own link does NOT
+  fire.** Reason (Mike): on mobile, if touching the parent navigated away, the user
+  could never reach the submenu. Use `#` as the parent's link.
+- If you put a real URL on a parent that has submenus, **the platform disables that
+  link** - it just opens/closes. Remove the submenu and the parent link starts working
+  again. (Mike calls this out as a classic frustration point - users think the link is
+  broken. Good "configuration note" material.)
 
-## Visibility by Role and Circle
+## Visibility by Roles & Circles
 
-Each item has a list of Roles. A Role that is not on the list cannot see the item. Listed Roles can be set visible or hidden.
+- Per item (eyeball icon): a list of available Roles. **If a Role isn't listed, that
+  Role has no access to the item under any circumstance.** Listed Roles can be
+  toggled visible/invisible.
+- For CRM Target Roles (Client, Prospect): filter by **Circle(s)**.
+- **Two-step show/hide logic:** SHOW the item to a broad group (e.g., everyone in
+  four Circles), then HIDE it from an exclusion subset (a fifth Circle) - "everyone
+  from this group UNLESS they fit this other description." Two controls: **Show Menu**
+  (broad group) and **Hide Menu** (exclusion group).
 
-For Clients and Prospects, visibility can also be filtered by Circle, with two controls:
+## Dynamic Menus (NOT manually controllable)
 
-- **Show Menu** to a broad group, for example everyone in four Circles.
-- **Hide Menu** from an exclusion group, for example a fifth Circle.
+Some menu items have **no visibility controls** - the platform builds/hides them
+dynamically based on assignments, not Custom Menu settings:
 
-Together they mean "everyone in this group, unless they are also in that one".
+1. **LMS "Learn" menu** - invisible until the user is granted an LMS Product/Course;
+   appears automatically on assignment. (Admin side = "LMS" menu for managing Courses.)
+2. **Support menu** - staff-side access is controlled inside the Support Tickets
+   module's settings (who can answer/respond), not in Custom Menus.
+3. **The Dynamic Pages menu ("My Pages")** - the platform **builds a menu on the fly**
+   per logged-in user from the Portal Pages they can access:
+   - Top level: **My Pages**
+   - Second level: **Category/Menu Groups** (you define groups + their order)
+   - Third level: the Pages' **Menu Titles**
+   - No accessible Portal Pages → no My Pages menu at all.
+   - Per-page opt-out: **"Hide this page in the Dynamic Pages menu"** - hide every
+     page and the menu is never built (preferable when hand-building a simpler menu,
+     e.g., one Top-Level item linking straight to a Portal Page). Full spectrum:
+     fully dynamic, fully manual, or anywhere between.
 
-## Menus the platform builds itself
+## No-Code Click Options (menus as automation triggers)
 
-Some menus have no visibility controls because the platform builds or hides them from assignments:
+Available on **new Menu Items, Button Blocks, and hyperlinks** (Content Block Editor):
 
-1. **The LMS "Learn" menu** appears once the person is given an LMS Product or Course.
-2. **The Support menu** for staff is controlled in the Support Tickets module settings.
-3. **The "My Pages" menu** is built for each logged-in person from the Portal Pages they can access. It has three levels: My Pages, the groups you define, and each page's menu title. With no accessible pages, it does not appear. A page can be hidden from it with "Hide this page in the Dynamic Pages menu". Hiding every page removes the menu, which suits a hand-built simpler menu. The menu can be fully dynamic, fully manual, or in between.
-
-## Clicks that start automations
-
-New menu items, Button Blocks, and links can point to:
-
-- A direct address, relative or external.
-- A platform destination, such as a Portal Page, Project Files, payment history, the Billing Dashboard, or Shared With Me Folders.
-- An Auto-Template, which runs one automation or a whole set as soon as it is clicked.
-
-This is Click-to-Trigger inside navigation. A menu or a set of buttons becomes a way for the client to choose a path. See [The Automation Model](automation-model.md).
+- Direct links (relative/external - e.g., your website)
+- Direct platform destinations: **Portal Pages, Project Files, payment history,
+  Billing Dashboard, Shared With Me Folders**, etc.
+- **Trigger Auto-Templates on click** - a menu item or button fires a pre-built
+  Auto-Template: one or two Automations, or a whole stack, immediately on click.
+  **This is the Click-to-Trigger mechanism ([automation-model](automation-model.md)) living inside
+  navigation** - a menu becomes a workflow control surface.
 
 ## Not yet confirmed
 

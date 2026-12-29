@@ -5,6 +5,8 @@
 
 This is an example. The owner's specific needs win. Keep, shorten, reorder, or drop any step to match how the business actually works.
 
+The architect library covers bookkeeping and tax preparation inside its accounting and tax chain, now carried in full by [niche chain 01, Accounting / CPA](niche-01-accounting-cpa.md). Read that chain alongside this one.
+
 ## When this chain fits
 
 A bookkeeping business that serves small businesses on a monthly retainer, takes on catch-up or clean-up projects, or offers a lower-cost monthly subscription for low-volume clients.

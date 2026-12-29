@@ -1,73 +1,228 @@
 # The CRM model: Roles, Companies, Contacts, and staff assignments
 
 - Purpose: Explains the SuiteDash Role ladder and its limits, Companies and Primary Contacts, the Profile Switcher, Coordinators, and Salespersons.
-- Last updated: Sunday, December 27, 2026 (Eastern)
+- Last updated: Tuesday, December 29, 2026 (Eastern)
 
 TL;DR: People move from the unknown audience toward Client through Subscriber, Lead, Prospect, and Client, but no step is required. Each Role limits what the platform allows: Leads have no portal and no Circles, and only Clients can have Projects. A Company acts through its Primary Contact. Every Target has one Coordinator.
 
-## The journey toward Client
+The text below is the full architect guidance for this topic, sanitized for public reading. Internal notes were removed; nothing else was summarized away.
 
-The target audience is the mass of people who do not know the business yet. The CRM moves them toward **Client**, an active, profitable relationship.
+> **Source:** Mike's First Principles training video transcript (CRM core concepts),
+> dumped 2026-08-13. This is the authoritative conceptual foundation - Mike's own
+> teaching language. Near-verbatim in structure; analogies preserved because they are
+> teaching tools the Workflow Designer can reuse in "why" explanations.
+>
+> **Status:** Core captured from transcript.
 
-| Level | Where they are | What they can have |
-|---|---|---|
-| **Subscriber** | Marketing only. Not in the CRM | Email marketing and Drip Sequences in a Marketing Audience |
-| **Lead** | In the CRM | Follow-ups, Notes, Tags, Audiences. No portal, no Circles, no Estimates, Proposals, or Documents, no Projects |
-| **Prospect** | In the CRM | Optional portal access, Estimates, Proposals, Documents for signature, Circles. No Projects. No Invoices |
-| **Client** | In the CRM, highest Role | Everything, including Projects and invoicing |
+## The journey: Target Audience → Client
 
-No rule says a Target must pass through every level. A business may bring people in as Clients, or as Prospects and then Clients, or skip Leads. Each business decides which levels fit, and transitions usually happen by automation or by staff at thresholds the business defines. The move from Lead to Prospect is done by staff. Proposal approval converts a Prospect to a Client.
+The target audience = the mass of people on the internet you don't know yet, whom you
+want to move toward your organization. The CRM model moves them through a series of
+steps toward the ultimate goal: **Client** - an active, profitable relationship.
+
+```
+Target Audience (unknown, out on the internet)
+      │
+      ▼
+SUBSCRIBER ──── marketing level only ── NOT in the CRM
+      │            ("a bite" - they interact)
+      ▼
+LEAD ────────── in the CRM, no Portal access
+      │
+      ▼
+PROSPECT ────── in the CRM, optional Portal access, sales assets
+      │
+      ▼
+CLIENT ──────── highest CRM Target role; active profitable relationship
+```
+
+**There is no hard rule that a Target must pass through every level.** A business may
+bring people in directly as Clients, or as Prospects then Clients, skip Leads entirely,
+etc. Each business decides which levels fit its use case and builds workflows around
+that. Level transitions are typically driven by Automations on thresholds the business
+defines ("ready for your CRM or not ready" is a per-business decision).
 
 ## The Roles in detail
 
-**Subscriber.** Lives in a Marketing Audience and receives marketing email. There is no Contact or Company record, only an email and whatever name they gave. If a Subscriber later enters the CRM, the platform recognizes them: they stay a Subscriber in the Audience and now also exist in the CRM. Leads, Prospects, and Clients can be Subscribers at the same time, which is useful because Clients should keep receiving marketing.
+### Subscriber (marketing level - NOT a CRM role)
 
-**Lead.** An address book of people somewhat qualified as future clients, worth following up but with little interaction yet. Example: noting businesses seen while driving around, adding them as Leads, and scheduling Follow-ups. Leads have no username or password.
+- Lives in a **Marketing Audience** - receives email marketing / Drip Campaigns.
+- **NOT in the CRM.** No Contact/Company record. You have their email + whatever name
+  they gave; nothing more. Found in the Marketing Audience list, never in Contacts.
+- Analogy: fishing - thousands in the lake, you're throwing lures.
+- Typically the *first, most surface* relationship - they came through a signup
+  (Subscriber Form) with only mild interest.
+- **Identity resolution:** if a Subscriber later "bites" and is added to the CRM as a
+  Lead/Prospect/Client, the platform recognizes it - they remain a Subscriber in the
+  Audience AND now exist in the CRM.
+- Lead/Prospect/Client can ALSO be Subscribers simultaneously (you want Clients to
+  receive marketing too). Adding to an Audience is optional when adding to the CRM.
+- **Cross-link:** this is why the Subscriber Form is a "Pre-Entry Point"
+  (see [entry-points](entry-points.md)) - it enters a Target into *marketing*, not into the CRM.
 
-**Prospect.** One step beyond Lead. A Prospect can be given portal access, for example to see case studies, so the portal works as a sales tool. Estimates, Proposals, and Documents for signature are available. A Project cannot be created for a Prospect, because a Project means a working relationship, which is a Client.
+### Lead (CRM role, lowest)
 
-**Client.** The highest Role for CRM Targets: they pay, and business is being done. Portal access is optional, and many interactions also work by email or direct links.
+- **In the CRM.** Think: an address book of people you've *somewhat qualified* as
+  prospective future Clients - you want to follow up, but there's little interaction yet.
+- Canonical example (Mike): driving down the street listing businesses you'd like to
+  talk to - record them, add them as Leads, then use CRM tools to schedule Follow-ups
+  and reminder events to initiate the relationship.
+- **NO Portal access.** No username/password. The relationship hasn't developed that far.
+- Can: schedule events/Follow-ups, be added to Audiences, keep Notes, be converted
+  to Prospect or Client.
 
-Industries use "lead" and "prospect" differently. These are SuiteDash's meanings. The ladder and its limits are what matter.
+### Prospect (CRM role, middle)
 
-## Say "prospective client" in explanations
+- **In the CRM**, one level beyond Lead.
+- **CAN be given Portal access** (optional) - e.g., to show case studies or work
+  samples, using the Portal as a sales tool to push them toward Client.
+- **Sales assets are available:** Estimates, Proposals, Contracts/Documents for
+  signature - everything needed to close before the Client phase.
+- **CRITICAL LIMIT: you cannot create a Project for a Prospect.** A Project means an
+  exchange-of-value working relationship - that is, by definition, a Client.
 
-When describing a scenario, say **prospective client** rather than the Role names. Use the capitalized Role names only when referring to the platform mechanism, for example "convert to the Client Role". People lose confidence when they must learn an internal concept to understand their own workflow. Explain in business terms first, and put platform mechanics in the setup steps.
+### Client (CRM role, highest)
 
-## Companies and Contacts
+- The highest role available for CRM Targets. Definition: an **active, profitable
+  relationship** - they pay you, you do business.
+- Portal access optional (most choose yes) - but many interactions work fine over
+  email and non-logged-in / direct-link tools.
 
-Think of it from the billing side. When the business works with a Company, the invoice goes to the Company and is paid from a Company account. Assign Invoices and Projects to the Company. A Contact is an individual person, such as a sole proprietor, and the invoice goes to that person.
+### Roles carry functionality limits (design-critical)
+
+Roles are not just labels - they gate what the platform allows:
+
+| Capability | Lead | Prospect | Client |
+|---|---|---|---|
+| In the CRM | | | |
+| Portal access | | optional | optional |
+| Estimates / Proposals / Documents | | | |
+| **Projects** | | **(hard rule)** | |
+| Circles membership | | | (see [circles](circles.md)) |
+
+**Nomenclature caveat (Mike):** every industry uses "lead"/"prospect" differently - 
+these definitions are SuiteDash's interpretation; the structure follows standard
+business logic. Don't get caught up in naming; the *ladder and its limits* are what matter.
+
+**Voice rule (Mike, 2026-08-13):** the Workflow Designer should NOT talk in terms of
+"Prospect"/"Client" (the Role names) when narrating scenarios. The safer generic term is
+**"prospective client"** - it covers all scenarios without committing to a specific Role
+ladder position. Reserve "Prospect"/"Client" (capitalized) for references to the actual
+platform Role mechanism (e.g., "convert to the Client Role"); everywhere else - 
+stage descriptions, node descriptions, "why" explanations, summaries - say
+**"prospective client."**
+
+**The rationale (Mike) - a general design philosophy:** understanding the Roles and
+how they work is a *comprehension burden*. **People catastrophize when they don't
+understand something immediately** - so we take out every point of friction we can.
+Speaking in Role names forces the user to learn the Role ladder just to read their own
+workflow; "prospective client" reads correctly with zero learning. **General principle
+for the Designer: never make the user comprehend a platform-internal concept in order
+to understand their own workflow.** Explain in business terms first; platform mechanics
+appear only in configuration steps where they're actually being configured.
+
+## Companies vs. Contacts
+
+- Best lens: **the tax standpoint.** Doing business with a Company = invoice issued to
+  the Company, paid from a Company bank account - the entire money trail is
+  company-to-company. Assign Invoices and Projects to the Company.
+- A **Contact** = an individual person (sole proprietor, no company setup) - you issue
+  the Invoice directly to the person, first name + last name.
 
 ## Primary Contact
 
-A Company cannot log in or type. Every Company needs a **Primary Contact**: a person with a name and, most importantly, an email address. The Primary Contact acts as the Company. All communication with the Company goes to the Primary Contact, and only to that person. There is exactly one Primary Contact per Company at a time.
+- A Company can't be interacted with directly - *"companies don't have fingers and
+  don't type on keyboards."* Every Company needs a **Primary Contact**: a person with
+  first name, last name, and (most importantly) an **email address**.
+- The Primary Contact **interacts AS the Company** - that is the entirety of the
+  relationship.
+- **Swappable ad infinitum:** when the person leaves (Mike: "moves upstate to raise
+  alpacas and live in a yurt"), assign a new Primary Contact and business continues - 
+  all Invoices, Projects, and CRM history stay attached to the Company, untouched.
+- Analogy: the Company is the car; the Primary Contact is whoever currently sits in
+  the driver's seat.
 
-The Primary Contact can be changed as often as needed. When the person leaves, a new Primary Contact takes over, and all Invoices, Projects, and CRM history stay with the Company. Picture the Company as the car and the Primary Contact as whoever is in the driver's seat. See [The architect mindset](architect-mindset.md), section 20.
+## Multiple Companies + Profile Switcher
 
-## Several Companies and the Profile Switcher
-
-One person can be Primary Contact for many Companies. At login, the **Profile Switcher** lets them choose which Company to represent, and they can also act as themselves. Example: a CPA handles taxes for three companies and the personal return of the owner of all three.
-
-Profiles stay separate. Nothing crosses between them. Removing someone as Primary Contact removes that access cleanly, and the new Primary Contact uses their own Profile Switcher.
+- One person can be Primary Contact for **many** Companies simultaneously.
+- On login, the **Profile Switcher** lets them choose which Company to represent - 
+  "sitting down in the seat of the car and driving the company." It's like putting on
+  a mask: they ARE Company A now; switch, and they're Company B.
+- They can also switch to represent **themselves personally** as an individual Contact.
+- Canonical use case (Mike): a CPA doing taxes for three Companies plus the personal
+  taxes of the entrepreneur who owns all three.
+- **Encapsulation guarantee:** no crossing of assets, no data leakage between profiles - 
+  everything is clean and insulated.
+- Removing someone as Primary Contact revokes that access cleanly - no residual data;
+  the new Primary Contact takes over via their own Profile Switcher.
 
 ## Coordinator
 
-The **Coordinator** is the Staff Member who is the point of contact for a CRM Target. Every Target always has exactly one. It can be changed by hand or by automation. A common pattern is staged onboarding: one Coordinator for the first part, then a specialist, with the handoff done by a Set Coordinator action at the transition.
+- A **Staff Member** (can be you) who is the **point of contact for each CRM Target**.
+- **Required field** - every CRM Target always has exactly one Coordinator assigned.
+- Gives a definite, dynamically-assignable point of contact per Target.
+- Can be changed manually **or via Automation** - canonical pattern: staged onboarding
+  where Phase 1 = Coordinator A, Phase 2 = Coordinator B (a specialist); the phase-
+  transition Automation includes a "set Coordinator" step and the handoff is instant.
 
-## Salesperson
+## Staff Roles - the internal ladder (article 291, last updated 2025-12-19)
 
-Salesperson has two meanings:
+Staff (Internal) roles, highest to lowest - the platform enforces **"up the ladder"
+changes only**: you can promote a user (Teammate → Project Manager → Admin) but
+**cannot demote**; the only way down is delete-and-re-add the user (demotion breaks
+visibility of assets the user was already added to):
 
-- **A staff Role.** A Salesperson can work on assigned Projects and has broad CRM access, but can edit or delete only Companies and Contacts they created, and can "Claim" Contacts.
-- **A per-Target field.** Each Target can have an assigned Salesperson, next to the Coordinator. The Coordinator is the point of contact. The Salesperson owns the sale. It can be set when the record is created, by a Kickoff Form, or by the Set Salesperson action.
+1. **Super Admin** - owns the license; full access incl. Manage Account; **exactly one
+   per account, unchangeable**
+2. **Admin** - nearly everything; cannot touch the Super Admin's details, Manage
+   Account, or white-label options/integrations. (**Admin Manager** toggle: like Admin
+   but CAN be given white-label access; multiple allowed - article 621)
+3. **Project Manager** - Admin-level in **Projects + CRM** only; no Office areas, no
+   Admin Settings
+4. **Office Manager** - Admin-level in **Office + CRM** only; no Projects section, no
+   Admin Settings
+5. **Teammate** - limited Projects access; only assigned Projects, limited within them
+   (no Client Talk); **cannot be Project Leader**
+6. **Salesperson** - see next section
+7. **Freelancer** - like Teammate minus Team Talk, Files, Live Chat
 
-By default all Salespersons see all Contacts and Companies. Claiming hides a record from other Salespersons, which suits commission-based teams. A claimed Contact can also be shared with other Salespersons as view-only. Admins and Office Managers always see everything. A Target can be claimed by only one Salesperson and still have a different Coordinator.
+## Salesperson (the field AND the Role) - enriched 2026-08-30
 
-For accounts with several Companies under one Primary Contact, a CRM setting chooses Shared Mode or Exclusive Mode. In Exclusive Mode, one Salesperson gets the whole group, and claiming instantly replaces other Salespersons in that group. Because of that, treat Set Salesperson as an action with possible side effects, and mention it when the owner uses Salespersons.
+**Two meanings, one name** (official nomenclature capitalizes it):
 
-## Staff Roles
+- **The Staff Role (article 291):** a lower-level internal user - Teammate-like in
+  Projects (assignable to Projects/Tasks), PLUS broad **CRM access**: can create
+  Companies, Contacts, Follow-ups, Goals; can **edit/delete only Companies & Contacts
+  they themselves created**; unique ability to **"Claim"** Contacts.
+- **The per-Target assignment field (articles 421, 95, 84, 433):** every Target can
+  have an **assigned Salesperson** - a second staff-assignment field **alongside
+  Coordinator** (Coordinator = point of contact; Salesperson = sales ownership +
+  visibility). Assigned on contact/company create screens, via Kickoff Forms (84),
+  or via the **Set Salesperson** Automation action (433, last updated 2026-08-05).
 
-From highest to lowest: Super Admin (one per account, cannot be changed), Admin, Project Manager, Office Manager, Teammate, Salesperson, Freelancer. Staff Role changes go up only. Moving someone down means removing and re-adding the user. Teams are the staff-side equivalent of Circles.
+**The Claiming / visibility model (article 421, last updated 2024-10-25):**
+- Default: all Contacts/Companies are visible to all Salespersons. **"Claiming"** a
+  Contact/Company **hides it from all OTHER Salespersons** - built for insulated,
+  commission-based sales teams. The restriction binds **only the Salesperson Role**;
+  Admins & Office Managers always see everything.
+- A Target can be Claimed by **only ONE** Salesperson but can simultaneously have a
+  **different Coordinator**. If the Salesperson *is* set as Coordinator, the Claim is
+  automatic. A Contact can additionally be **Shared** with other Salespersons
+  (view-only; they can't see visibility options).
+- **Shared Mode vs. Exclusive Mode** (CRM > Settings) governs multi-Company Networks:
+  *Shared* = each Company in a Primary Contact's network can be claimed by a different
+  Salesperson (who then share visibility of the common Primary Contact); *Exclusive* =
+  ONE Salesperson gets the **entire Network** (Primary Contact + all their Companies) - 
+  triggering an Exclusive claim **instantly replaces** any other Salesperson assigned
+  anywhere in that Network. This is why article 433 warns that the Set Salesperson
+  Automation "can have an automated downstream effect."
+- **Self-claim paths:** a Salesperson creating a Contact/Company (or whose Kickoff
+  Form is submitted) auto-claims it; the "Claimed by" option is hidden from them.
+- Commission pattern (433): an invoice-paid Automation can update a Custom Field on the
+  Client's **Salesperson** (e.g., `[[current_value]] + [[inv_payment]] * 0.25` = 25%
+  commission accrual).
+- **DDP categories exist for both Coordinator and Salesperson** (article 294) - both
+  fields are first-class mergeable data.
 
 ## Not yet confirmed
 
