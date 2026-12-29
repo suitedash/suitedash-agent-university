@@ -1,7 +1,7 @@
 # Agent University chains: index
 
-- Purpose: Lists the 10 generic chains and the 29 niche chains, with one line on which kind of business each suits.
-- Last updated: Sunday, December 27, 2026 (Eastern)
+- Purpose: Lists the 10 generic chains and the 33 niche chains, with one line on which kind of business each suits.
+- Last updated: Tuesday, December 29, 2026 (Eastern)
 
 Chains are worked examples of how to set up SuiteDash for a kind of business. They are not single automations, and they are not rules. The owner's specific needs win. Pick the one closest chain, adapt it, and borrow a step from another only if the owner's process needs it. Use [the bridge](../bridge.md) to choose, and read the matching satellites in the [satellite index](../satellites/index.md).
 
@@ -57,6 +57,10 @@ These suit a specific industry. If the owner's industry is listed, start here.
 | 27 | [Manufacturing](niche/niche-27-manufacturing.md) | Standard and made-to-order supply for business buyers |
 | 28 | [Logistics](niche/niche-28-logistics.md) | Freight quotes, pickups, and shipment status |
 | 29 | [Automotive](niche/niche-29-automotive.md) | Service, repair, and detailing for drivers and fleets |
+| 30 | [Interior Design](niche/niche-30-interior-design.md) | Design engagements from concept through procurement to install day. From the architect library; not one of the 29 signup niches |
+| 31 | [Recruitment / Staffing](niche/niche-31-recruitment-staffing.md) | Hiring clients and candidates moving through the account side by side. From the architect library; not one of the 29 signup niches |
+| 32 | [Course Creator](niche/niche-32-course-creator.md) | A signature course sold through a launch funnel, with a subscription upsell. From the architect library; not one of the 29 signup niches |
+| 33 | [SaaS](niche/niche-33-saas.md) | Self-serve free trials that convert to paid Subscription Plans. From the architect library; not one of the 29 signup niches |
 
 The niche list is also in the [niche chain index](niche/index.md).
 

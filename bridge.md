@@ -28,7 +28,7 @@ TL;DR: Listen to the owner, answer a short set of routing questions, read the ar
 | What details does the business collect, and where should they appear? | [Dynamic Data](satellites/dynamic-data.md), [Circle, Tag, or Custom Field](satellites/circle-tag-or-custom-field.md) |
 | Does the owner want to start from ready-made designs? | [The Template Library](satellites/template-library.md) |
 
-Always read [The architect mindset](satellites/architect-mindset.md). It holds the decision rules the other files rely on.
+Always read [The architect mindset](satellites/architect-mindset.md). It holds the decision rules the other files rely on. The routing table is a starting point. The full architect library, including the background pages, the tool-choice pages, and the calibration pages in the [satellite index](satellites/index.md), is here to read.
 
 ## Choosing a chain
 

@@ -1,7 +1,7 @@
 # Agent University niche chains: index
 
 - Purpose: Lists the 29 niche chains, one for each named industry on the signup niche selector tied to the Template Library packs. Other is not a niche.
-- Last updated: Sunday, December 27, 2026 (Eastern)
+- Last updated: Tuesday, December 29, 2026 (Eastern)
 
 Each chain is a worked example of how to set up SuiteDash for a kind of business, not a single automation. Each one says near the top that it is an example and that the owner's specific needs win.
 
@@ -38,3 +38,14 @@ These files are in `chains/niche/` in the `suitedash-agent-university` repo.
 | 27 | Manufacturing | [niche-27-manufacturing.md](niche-27-manufacturing.md) |
 | 28 | Logistics | [niche-28-logistics.md](niche-28-logistics.md) |
 | 29 | Automotive | [niche-29-automotive.md](niche-29-automotive.md) |
+
+## More niche chains from the architect library
+
+These four niches are in the architect library and are not among the 29 signup niches.
+
+| # | Niche | Chain |
+|---|---|---|
+| 30 | Interior Design | [niche-30-interior-design.md](niche-30-interior-design.md) |
+| 31 | Recruitment / Staffing | [niche-31-recruitment-staffing.md](niche-31-recruitment-staffing.md) |
+| 32 | Course Creator | [niche-32-course-creator.md](niche-32-course-creator.md) |
+| 33 | SaaS | [niche-33-saas.md](niche-33-saas.md) |

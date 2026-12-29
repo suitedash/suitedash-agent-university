@@ -1,88 +1,124 @@
 # Generators: the factories that create records
 
 - Purpose: Explains what a SuiteDash Generator is, lists the Generators, how they are started, and the naming rules for Proposals and Documents.
-- Last updated: Monday, December 28, 2026 (Eastern)
+- Last updated: Tuesday, December 29, 2026 (Eastern)
 
 TL;DR: A Generator is a blueprint that waits unchanged and creates a new record each time it is started, filled with the Target's data. Use the Dynamic Proposal Generator for automated proposals, and the Document Generator for anything that gets signed.
 
-## What a Generator is
+The text below is the full architect guidance for this topic, sanitized for public reading. Internal notes were removed; nothing else was summarized away.
 
-A Generator is a blueprint: a prepared item that sits unchanged until it is called. When it is started, by hand, by an automation, by a form submission, by a schedule, or by an integration, it creates a **new, separate record** from the blueprint plus the data passed in, usually the Target. The blueprint never changes and can be used again and again.
+> **Sources:** Mike's complete Generators list (dumped 2026-08-13) + First Principles
+> Automation Concepts transcript + Automation Suite screenshot. This satellite is
+> the authoritative Generator reference.
+>
+> **Status:** Complete - 18 Generators + 2 production-only + trigger paths.
+> The Generators seen in production are explained in
+> [generators-background](generators-background.md).
 
-A Proposal Generator is not a Proposal. It is a factory that creates Proposals. The only variable is the Target. Records can always be created by hand. Generators are the automation path.
+## The official definition (Mike, 2026-08-13)
+
+**A Generator is a blueprint:** a pre-configured entity that sits unchanged in the
+platform, waiting to be called into action. When triggered - manually, by an
+Automation, by a form submission, by a Schedule, or by an integration - it produces a
+**new, standalone entity** built from the blueprint plus the data passed in at that
+moment (usually the Target). **The blueprint itself never changes; it can be triggered
+again and again, spawning a fresh child every time.**
+
+The factory analogy (video): the Toyota assembly line - configured to spec, waits,
+then produces a personalized product in milliseconds when combined with a Target.
+*"A Proposal Generator is not a Proposal - it's a factory that creates Proposals."*
+The only variable is the Target (the Target-variable principle, [automation-model](automation-model.md)).
+Manual creation of products is always possible - Generators are the automation path.
 
 ## Billing Generators
 
-| Generator | What it creates |
-|---|---|
-| **On-Demand Invoice Generator** | A prepared Invoice assigned to the Target. Started by hand, by automation, or by a Kickoff Form. Only for Clients. |
-| **Recurring Invoice Generator** | A new Invoice each cycle for each assigned client or Circle, until stopped |
-| **Accumulating Invoice Generator** | A running tab. Items are added as work happens, and each cycle rolls them into one Invoice and resets the tab |
-| **On-Demand Estimate Generator** | A prepared Estimate assigned to the Target |
-| **Proposal Generator (Dynamic)** | A Proposal that belongs to no one until an automation starts it, then creates a Direct Proposal for the Target |
+| # | Generator | What it produces / how it works |
+|---|---|---|
+| 1 | **On-Demand Invoice Generator** | Pre-configured invoice (line items, amounts, payment options, gateways). Triggered + given a Target → complete Invoice assigned to that client. Triggers: manual from a contact, Automation, or Kickoff Form |
+| 2 | **Recurring Invoice Generator** | Invoice blueprint on a schedule. Every cycle, auto-generates a fresh Invoice per assigned client **or Circle** - same items every cycle, forever, until stopped |
+| 3 | **Accumulating Invoice Generator** | A **"running tab"** - add items as you work; when its schedule fires, rolls everything accumulated into one generated Invoice, **resets itself empty**, starts accumulating again |
+| 4 | **On-Demand Estimate Generator** | Pre-configured Estimate blueprint → complete Estimate assigned to the Target. Manual, Automation, or Kickoff Form |
+| 5 | **Proposal Generator (Dynamic)** | A pre-created Proposal that **belongs to no one** - exists only to be referenced by an Automation; when triggered, generates a **Direct Proposal** assigned to the Target on the fly. (Official UI action name: **Dynamic Proposal Generator**) |
 
-## Document and file Generators
+## Document & File Generators
 
-| Generator | What it creates |
-|---|---|
-| **Document Generator** | A prepared document or contract with live data merged in, ready for signature |
-| **Folder Generator** | A prepared folder and file structure inside a Contact's, Company's, or Project's files |
+| # | Generator | What it produces / how it works |
+|---|---|---|
+| 6 | **Document Generator** | Pre-built document/contract structure (block-editor or PDF). On trigger - manual at creation, on contact/staff/company creation, or by Automation - **merges live data** into the blueprint → complete Document ready for signature. The Document is born carrying the Generator's configured Automations and fires them when signed. There is no separate "document template": the Generator is the template ([automation-model](automation-model.md), Mike 2026-12-08) |
+| 7 | **Folder Generator** | Predefined folder/file structure → generates the entire folder tree (with files) inside a contact's, company's, or project's file area |
 
 ## Project Generators
 
-| Generator | What it creates |
-|---|---|
-| **Project Generator** | A prepared Project with its settings and assignments, optionally with a Task Template. Can also run on a schedule. Only for Clients. Scheduled generation requires at least one Client or Circle assigned. |
-| **Task Template** | Prepared Phases and Tasks created inside a Project, with due dates as Relative Dates from the Based-On Date |
+| # | Generator | What it produces / how it works |
+|---|---|---|
+| 8 | **Project Generator** | A "pre-created" Project: title pattern, assignments, visibility, settings, optionally a paired Task Template → complete Project for the right client. Can also run **on a schedule** (auto-generate Projects) |
+| 9 | **Task Template (Task/Phase Generator)** | Blueprint of Phases and Tasks → generates real Phases/Tasks inside a Project - alone or inside a Project Generator. (Due dates as Relative Dates swiveling off the Based-On Date - [automation-model](automation-model.md)) |
 
-## CRM and marketing Generators
+## CRM & Marketing Generators
 
-| Generator | What it creates |
-|---|---|
-| **Follow-up Generator** | A prepared sequence of calendar Follow-ups, placed on the Calendar at once. Often used for the sales follow-up sequence. Each Follow-up can run its own automations when marked complete |
-| **Deal Generator** | A prepared Deal for the Target in a chosen Stage. Can be started through Zapier |
-| **Drip Sequence Template** | A prepared sequence of drip emails loaded into an Email Marketing list |
+| # | Generator | What it produces / how it works |
+|---|---|---|
+| 10 | **Follow-Up Generator** | Pre-configured sequence of Follow-Ups (Calendar events) → instantly generates the whole series on the calendar - the classic sales-cycle touch sequence |
+| 11 | **Deal Generator** | Pre-configured Deal blueprint → new Deal (Pipeline card) for the Target, placed in the configured Stage. **Triggerable via Zapier** |
+| 12 | **Drip Sequence Template** | Blueprint sequence of drip emails → loaded into an Email Marketing List, generates the full set of autoresponder drips for that list |
 
-## Recurring and reusable blueprints
+## Recurring Blueprint Generators
 
-| Generator | What it creates |
-|---|---|
-| **Recurring Task Generator** | A blueprint Task copied into a new Task each cycle. Different from a Task Template, which builds structure inside Projects |
-| **Recurring Expense Generator** | A new one-time Expense each cycle |
-| **Quiz** | A personal Quiz for each assignment, frozen as it was when assigned, so later edits do not change what assigned people see |
-| **Schedule** | A personal set of timed steps for each Target added. CRM Schedules are only for Prospects and Clients. Staff Schedules are separate. |
+| # | Generator | What it produces / how it works |
+|---|---|---|
+| 13 | **Recurring Task Generator ("Blueprint Tasks")** | A Task flagged as recurring blueprint: every cycle the platform **duplicates it into a new standalone Task**; the blueprint advances to its next run date and waits. **Distinct from a Task Template** (Template spawns structure inside Projects; Blueprint Task spawns copies of itself on a schedule) |
+| 14 | **Recurring Expense Generator** | Recurring expense blueprint → every cycle generates a new standalone one-time Expense (line items + attachments copied); blueprint advances unchanged |
+| 15 | **Quiz** | Quiz blueprint → each assignment (manual or "Add to Quizzes" Automation) generates a personal quiz instance with content **frozen into an immutable snapshot** - later edits never change what already-assigned Targets see |
+| 16 | **Schedule** | Blueprint of timed emails/actions → each Target added materializes a personal set of scheduled action instances (own run date + delivery state) that execute on their timers. Same shape as Drip Sequence Template |
 
-## Intake and onboarding Generators
+## Intake & Onboarding Generators
 
-| Generator | What it creates |
-|---|---|
-| **Checklist Generator** | A personal Checklist for each assignment, for a Prospect, Client, or Staff Member |
-| **Appointment Generator** | A bookable appointment type. Each booking creates an Appointment that stays linked to its Generator's availability and settings |
+| # | Generator | What it produces / how it works |
+|---|---|---|
+| 17 | **Checklist Generator** | Template of Checklist Items → each assignment generates a personal Checklist instance (prospect, client, or staff); unlimited Targets, each their own copy |
+| 18 | **Appointment Generator** | A bookable Appointment Type (duration, availability, staff assignment, reminders, meeting provider) → each booking generates a new Appointment. Shape difference: bookings **stay linked** to the Generator (availability/settings) rather than detaching fully |
 
-## Also available
+## Also available: Sales Room Generator and Auto-Decision
 
-- **Sales Room Generator.** Creates a personalized Sales Room for a Contact. Its contents are not documented here, so do not describe them in a proposal.
-- **Auto-Decision.** An A.I.-powered action that chooses an Auto-Template. How it decides is not documented here.
+- **Sales Room Generator.** Creates a personalized Sales Room for a Contact: an unlisted mini website for one contact, reached by a coded link, kept current through Custom Fields while a sale takes several conversations. What it contains and its limits: [Billing and sales tools](billing-and-sales-tools.md), and [Generators background](generators-background.md).
+- **Auto-Decision.** An A.I.-powered action that chooses an Auto-Template. It fits decisions that depend on many answers together, above all free text. How it decides, and where it runs: [Marketing, support, and team tools](marketing-support-and-team-tools.md), and [Generators background](generators-background.md).
 
-## Five ways a Generator starts
+## How Generators Get Triggered (the five paths)
 
-1. **By hand**, from a Contact or Company sidebar or the Generator's own screen.
-2. **By an automation**, since most Generators are Automation Suite actions.
-3. **By a Kickoff Form**, which can start Projects, Invoices, Estimates, Proposals, Documents, folders, Follow-ups, or Checklists on submission. This is the heart of the Kickoff machinery.
-4. **By a schedule**, for Recurring and Accumulating Invoice Generators and scheduled Project Generators.
-5. **By an integration**, such as the Deal Generator through Zapier.
+1. **Manually** - contact/company profile sidebar, or each Generator's management screen
+2. **By an Automation** - nearly every Generator is an Automation Suite action, so any
+   of the 72 Automation Opportunities can fire one
+3. **By a Kickoff Form / Intake Form** - submissions trigger Generators as part of
+   onboarding (Project, Invoice, Estimate, Proposal, Document, Folder structure,
+   Follow-Up sequence, or Checklist the moment a form is submitted) - **this is the
+   mechanical heart of the Kickoff machinery** ([entry-points](entry-points.md))
+4. **By a Schedule or Cron** - Recurring/Accumulating Invoice Generators and scheduled
+   Project Generators fire themselves on their cycles
+5. **By an Integration** - Deal Generator via Zapier
 
-## Templates that are not Generators
+## Honorable Mentions (template mechanisms, NOT true Generators)
 
-- **Proposal Templates** exist, but they are static starting points for building a Proposal by hand. They are copied, not started. Automated proposals always use the Dynamic Proposal Generator.
-- **Email, Portal Page, Dashboard, and Article Templates** are reusable content.
-- **Template Packs** bring whole sets of assets into a portal. See [The Template Library](template-library.md).
+- **Proposal Templates** - **THEY EXIST.** Static starting points for the *manual*
+  proposal builder; **copied, not triggered.** **automations use the (Dynamic) Proposal Generator; Proposal Templates
+  are merely static starting points for hand-built proposals - never confuse the two,
+  and the automation path is always the Generator.**
+- **Email / Portal Page / Dashboard / Article Templates** - reusable content blueprints;
+  produce content, not standalone business entities
+- **Community Templates / Template Packs** - platform-level blueprint bundles that
+  import whole asset sets (including Generators) into a Portal
+- **QR Code Generator** - a utility that renders QR codes; shares the name, not the pattern
 
-## Naming rules
+## Verified terminology rules (updated 2026-08-13)
 
-- Contracts, agreements, statements of work, engagement letters, and waivers use the **Document Generator** with eSigning, never the Proposal Generator.
-- Proposals present pricing and tiers. Documents are signed.
-- In a workflow, the proposal step is the Dynamic Proposal Generator.
+- **Contracts, agreements, SOWs, legal documents → Document Generator** (with eSigning),
+  NEVER Proposal Generator. A "Coaching Agreement" is a Document, not a Proposal.
+- **Proposals = sales presentations** (Circle-based tiered content - the Row/Column/Block
+  access controls in the content editor, resolved against the Target's Circles at generation
+  time, so one Generator emits genuinely different documents; confirmed 2026-09-07, see the
+  resolution at the end of [circles](circles.md)); **Documents = things that get signed.**
+- **The automation proposal path is the (Dynamic) Proposal Generator** - its output is
+  a **Direct Proposal**. "Proposal Templates" exist but are static manual-builder
+  starting points; in workflow/automation contexts always say **Proposal Generator**.
 
 ## Next
 

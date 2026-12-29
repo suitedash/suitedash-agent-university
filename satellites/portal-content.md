@@ -1,62 +1,123 @@
 # Portal Content: Dashboards, Pages, and the Content Block Editor
 
 - Purpose: Explains where the client experience lives in SuiteDash: dynamic content, Dashboard priority, Portal Pages, Start Pages, and Landing Pages.
-- Last updated: Sunday, December 27, 2026 (Eastern)
+- Last updated: Tuesday, December 29, 2026 (Eastern)
 
 TL;DR: Build one layout and let the platform fill it with each logged-in person's own data. Assign Dashboards and pages to Circles so the experience changes as people move between Circles. Use Dashboards as home base, Portal Pages for depth, Start Pages for temporary redirects, and Landing Pages for the public.
 
-## Static and dynamic content
+The text below is the full architect guidance for this topic, sanitized for public reading. Internal notes were removed; nothing else was summarized away.
 
-Static content is fixed for one person, which does not scale. Dynamic content is one generic layout where every piece fills itself based on who is logged in: their name, logo, picture, files waiting for them, Custom Field data, and charts. The platform knows who they are because they are logged in, and returns the page as if it were built for them.
+> **Source:** Mike's First Principles training transcript (Dashboards & Pages video),
+> dumped 2026-08-13. Covers: static vs. dynamic content, Dashboards + assignment
+> priority logic, the Content Block Editor, Portal Pages, Start Pages, Landing Pages,
+> and interlinking strategy.
+>
+> **Status:** Core captured. This is the "where the experience lives" layer - it
+> connects directly to [circles](circles.md) (Circles are the assignment mechanism everywhere
+> here) and [entry-points](entry-points.md) (Landing Pages are the public face that hosts forms).
 
-This applies to Dashboards, Portal Pages, and even Landing Pages through private blocks. It is the content side of building in advance: design once, and the platform personalizes for each viewer.
+## Static vs. Dynamic Content (the foundational principle)
+
+- **Static content** is hardcoded to one person - useless at scale ("we can't make
+  1,000 different pages for 1,000 Clients").
+- **Dynamic content:** build ONE generic layout; every piece populates itself based on
+  **who is authenticated** - their name, logo, profile picture, Files awaiting them,
+  Custom Field data, charts from their account.
+- The platform knows who they are by **authentication** (Known Target, logged in) and
+  returns the page as if it had been hand-built for them.
+- Applies everywhere content is built: Dashboards, Portal Pages, and even Landing
+  Pages (via private blocks - see below).
+- **This is the content-side expression of the pre-creation principle** ([circles](circles.md)):
+  design once, the platform personalizes per viewer.
 
 ## Dashboards
 
-The Dashboard menu item sits at the top for staff and clients, and points to a different Dashboard depending on who is logged in. After login, the default destination is the assigned Dashboard, unless a Start Page overrides it.
+- The **native Dashboard menu item** sits at the top of the menu for you, Staff, and
+  Clients. Where it points varies by who is logged in (dynamic).
+- **Default post-login destination = the assigned Dashboard** (unless overridden by a
+  Start Page - see below).
+- New accounts ship with two: the **Fallback Dashboard** (everyone) and the
+  **Super Admin Fallback Dashboard**. If one Dashboard suffices, just edit the Fallback.
+- There is **no limit** on Dashboard count (1, 50, 100 - as needed).
 
-New accounts come with a Fallback Dashboard for everyone and a Super Admin Fallback Dashboard. If one Dashboard is enough, edit the Fallback. There is no limit on the number of Dashboards.
+### Dashboard assignment priority logic (highest → lowest)
 
-### Which Dashboard a person gets, highest priority first
+1. **Individual assignment** - a specific person by name (the "Betty dashboard" - 
+   nothing else matters, this always wins)
+2. **Circle / Team assignment** - medium priority. (**Teams = the Staff-side
+   equivalent of Circles** - new fact, cross-link [crm-model](crm-model.md))
+3. **Role assignment** - lowest priority (Client, Prospect, Teammate, etc.)
+4. **Fallback Dashboard** - catches everyone with no other assignment; this is why the
+   Fallback exists, so every user always lands somewhere.
 
-1. **Individual assignment.** A specific person. This always wins.
-2. **Circle or Team assignment.** Teams are the staff-side equivalent of Circles.
-3. **Role assignment.** Client, Prospect, Teammate, and so on.
-4. **Fallback Dashboard.** Catches anyone with no other assignment.
+Canonical example (Mike): a "Tax Prep" Circle → "Tax Prep Dashboard." Everyone in the
+Circle lands there *unless* they're individually assigned elsewhere (priority 1 wins).
+Role is irrelevant because Circle outranks it.
 
-Example: a "Tax Prep" Circle gets the "Tax Prep Dashboard". Everyone in the Circle lands there unless they have an individual assignment.
+### Dashboard-swap pattern (lifecycle Dashboards)
 
-### Changing Dashboards over time
+Need Dashboard A in one stage and Dashboard B later? Create two Dashboards, assign each
+to its own Circle ("Dashboard Circle A" / "Dashboard Circle B"), and move the Target
+between Circles via Automation - their Dashboard changes at next login. **This is the
+Circle-transition habit applied to Dashboards** - the experience reconfigures itself
+when the wristband changes.
 
-To show one Dashboard early and another later, create both, assign each to its own Circle, and move the Target between the Circles by automation. The Dashboard changes at the next login.
+## Content Block Editor (the Workhorse)
 
-## The Content Block Editor
+- SuiteDash's **proprietary** editor - rows/columns layouts plus **platform-integrated
+  block types**: receive Files from clients, deliver Files, chart CRM data, etc.
+  Blocks are seamlessly integrated with CRM/platform data - this is *how* dynamic
+  content is actually built.
+- Found in all relevant parts of the platform (Dashboards, Portal Pages, Landing Pages).
+- **Row/block-level visibility by Circle:** assign a Dashboard to one Circle (1,000
+  viewers) and use a *second* Circle to show a specific row to only 200 of them.
+  Near-infinite segmentation within a single page.
+- Enables what Mike calls a **multimodal experience**: not one experience per client
+  type, but an experience that also changes with *where they are in the workflow* - 
+  content can change every login as they move through their journey.
 
-The Content Block Editor lays out rows and columns and offers blocks connected to platform data, such as receiving files from clients, delivering files, or charting CRM data. It is used on Dashboards, Portal Pages, and Landing Pages.
+## Portal Pages (the intranet)
 
-Rows, columns, and blocks can be shown or hidden by Circle. A Dashboard assigned to one Circle of 1,000 viewers can show one row only to the 200 who are also in a second Circle. This lets one page change with both the kind of client and where they are in the workflow.
+- Pages **inside** the Portal - login required.
+- **No per-user limit:** unlike Dashboards (one per user via priority logic), a Target
+  can have access to 500 Portal Pages at once. No platform limit on page count.
+- Equivalent to an **intranet** - a private multi-page site.
+- Canonical pattern (Mike): sell a product with 10 pages of instructions/diagrams →
+  create a Circle named after the product → build 10 Portal Pages → grant that Circle
+  access → add buyers to the Circle → access is automatic.
 
-## Portal Pages
+## Start Page (the interstitial)
 
-Portal Pages live inside the portal and need a login. Unlike Dashboards, a Target can have access to many Portal Pages at once, and there is no platform limit on pages. Together they work like a private intranet.
+- A Portal Page designated as the **post-login destination**, overriding the default
+  Dashboard landing - assigned to a specific Target or Circle.
+- **The use-case word is "interstitial"** - a short-term change in login/first-
+  experience behavior.
+- Canonical pattern (Mike): at a workflow stage, add the Target to a Circle tied to a
+  Start Page → next login they land on that page instead of the Dashboard → when the
+  stage ends, an Automation removes them from the Circle → they return to the
+  Dashboard. Temporary redirection, fully automation-driven.
 
-Example: a product comes with ten pages of instructions. Create a Circle named after the product, build the ten pages, give that Circle access, and add buyers to the Circle.
+## Landing Pages (the public face)
 
-## Start Pages
+- **Public URL, non-logged, designed for Unknown Targets** - the target audience.
+- Can host **signup forms** (entry-point connection: these are where Kickoff Form
+  Variants often live publicly), **Friendly URLs** for branding, and can be interlinked
+  into a **mini-website**.
+- **Private blocks:** if a visitor is *already authenticated* in the browser (a Known
+  Target), the page detects it and can show **private blocks/rows** the public never
+  sees - further restrictable **by Circle**.
+- **The teaser/conversion pattern (Mike, canonical):** publish an info page with
+  sections redacted/hidden → the public sees teasers → they sign up / convert → added
+  to a Circle → they revisit *the same URL* authenticated → the hidden content appears.
+  **Delivery is automatic and happens thousands of times with no manual work.**
 
-A Start Page is a Portal Page used as the destination after login, replacing the Dashboard, for a Target or a Circle. It is for temporary changes. Example: during one step, add the Target to a Circle tied to a Start Page. At the next login they land on that page. When the step ends, an automation removes the Circle and they return to the Dashboard.
+## Linking & Interlinking
 
-## Landing Pages
-
-Landing Pages have a public address and are built for visitors who are not logged in. They can host signup forms, including Kickoff Form Variants, use friendly addresses, and link together into a small website.
-
-If a visitor is already logged in, the page can show private blocks the public never sees, and those can be limited by Circle. A common pattern: publish a page with some sections hidden, let visitors see the teaser, and when they sign up and join a Circle, the same address shows them the hidden content. It happens automatically, as often as needed.
-
-## Linking
-
-Dashboards, Portal Pages, Start Pages, and Landing Pages are made to link to each other, mostly without code through the Content Block Editor. Use the right one for the job: Dashboard for home base, Portal Pages for depth, Start Pages for temporary redirects, Landing Pages for public sign-up and teasers.
-
-Dynamic Placeholder Links let one link send each logged-in client to their own place, such as their most recent Project. See [Dynamic Data](dynamic-data.md).
+- Dashboards, Portal Pages, Start Pages, Landing Pages are designed to interlink - 
+  much of it **no-code** via the Content Block Editor.
+- No limits on any of them. "Always use the right tool for the right job":
+  Dashboard = the home base, Portal Pages = depth/intranet, Start Page = temporary
+  redirects, Landing Pages = public acquisition + teasers.
 
 ## Not yet confirmed
 
